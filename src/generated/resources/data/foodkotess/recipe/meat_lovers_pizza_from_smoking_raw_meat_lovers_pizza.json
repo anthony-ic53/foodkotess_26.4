@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "experience": 0.35,
+  "group": "meat_lovers_pizza",
+  "ingredient": "foodkotess:raw_meat_lovers_pizza",
+  "result": {
+    "id": "foodkotess:meat_lovers_pizza"
+  }
+}

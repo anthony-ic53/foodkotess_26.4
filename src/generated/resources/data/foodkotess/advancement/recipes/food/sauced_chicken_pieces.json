@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_chicken_pieces": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:chicken_pieces"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:sauced_chicken_pieces"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_chicken_pieces"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:sauced_chicken_pieces"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "foodkotess:block/rotombo"
+    },
+    "facing=south": {
+      "model": "foodkotess:block/rotombo",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "foodkotess:block/rotombo",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "foodkotess:block/rotombo",
+      "y": 270
+    }
+  }
+}

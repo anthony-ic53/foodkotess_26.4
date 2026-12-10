@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.35,
+  "group": "raw_carrot_cake",
+  "ingredient": "foodkotess:raw_carrot_cake",
+  "result": {
+    "id": "foodkotess:carrot_cake"
+  }
+}

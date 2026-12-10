@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_adobo_turkey": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:adobo_turkey"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:adobo_cooked_turkey_from_smoking_adobo_turkey"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_adobo_turkey"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:adobo_cooked_turkey_from_smoking_adobo_turkey"
+    ]
+  }
+}

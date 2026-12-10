@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "almond",
+  "key": {
+    "#": "foodkotess:almond_planks"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "foodkotess:almond_pressure_plate"
+  }
+}

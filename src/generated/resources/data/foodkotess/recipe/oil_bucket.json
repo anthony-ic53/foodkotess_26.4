@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bucket",
+    "foodkotess:oil_bottle",
+    "foodkotess:oil_bottle",
+    "foodkotess:oil_bottle"
+  ],
+  "result": {
+    "id": "foodkotess:oil_bucket"
+  }
+}

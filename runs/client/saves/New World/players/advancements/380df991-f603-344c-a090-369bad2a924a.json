@@ -1,0 +1,189 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-06-06 21:19:53 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-06-06 21:19:54 -0500"
+    },
+    "done": false
+  },
+  "minecraft:recipes/food/flattened_wheat_dough_from_wheat_dough_stonecutting": {
+    "criteria": {
+      "has_wheat_dough": "2026-06-06 22:01:47 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/wheat_tortilla_from_smoking_flattened_wheat_dough": {
+    "criteria": {
+      "has_flattened_wheat_dough": "2026-06-06 22:01:55 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/wheat_tortilla_from_smelting_flattened_wheat_dough": {
+    "criteria": {
+      "has_flattened_wheat_dough": "2026-06-06 22:01:55 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/baleada": {
+    "criteria": {
+      "has_wheat_tortilla": "2026-06-06 22:02:12 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/taco_al_pastor_with_sauce": {
+    "criteria": {
+      "has_taco_al_pastor": "2026-06-06 22:02:25 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/ladder": {
+    "criteria": {
+      "has_stick": "2026-06-06 22:02:27 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_axe": {
+    "criteria": {
+      "has_stick": "2026-06-06 22:02:27 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/wooden_spear": {
+    "criteria": {
+      "has_stick": "2026-06-06 22:02:27 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_stick": "2026-06-06 22:02:27 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_hoe": {
+    "criteria": {
+      "has_stick": "2026-06-06 22:02:27 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_pickaxe": {
+    "criteria": {
+      "has_stick": "2026-06-06 22:02:27 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_shovel": {
+    "criteria": {
+      "has_stick": "2026-06-06 22:02:27 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/wooden_sword": {
+    "criteria": {
+      "has_stick": "2026-06-06 22:02:27 -0500"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-06-07 23:13:16 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/misc/breadcrumbs": {
+    "criteria": {
+      "has_bread": "2026-06-07 23:13:38 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/bread": {
+    "criteria": {
+      "has_wheat": "2026-06-07 23:13:51 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/hay_block": {
+    "criteria": {
+      "has_wheat": "2026-06-07 23:13:51 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/wheat_flour": {
+    "criteria": {
+      "has_wheat": "2026-06-07 23:13:51 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/wheat_dough": {
+    "criteria": {
+      "has_wheat_flour": "2026-06-07 23:13:59 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/egg_dough": {
+    "criteria": {
+      "has_wheat_flour": "2026-06-07 23:13:59 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/cauldron": {
+    "criteria": {
+      "has_water_bucket": "2026-06-07 23:14:05 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cake": {
+    "criteria": {
+      "has_egg": "2026-06-07 23:14:08 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/raw_pasta_from_egg_dough_stonecutting": {
+    "criteria": {
+      "has_egg_dough": "2026-06-07 23:14:10 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-06-07 23:14:11 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/bread_from_smelting_wheat_dough": {
+    "criteria": {
+      "has_wheat_dough": "2026-06-07 23:14:20 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/bread_from_smoking_wheat_dough": {
+    "criteria": {
+      "has_wheat_dough": "2026-06-07 23:14:20 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/smoker": {
+    "criteria": {
+      "has_furnace": "2026-06-07 23:14:28 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coal_block": {
+    "criteria": {
+      "has_coal": "2026-06-07 23:14:35 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/rotombo": {
+    "criteria": {
+      "has_campfire": "2026-06-07 23:15:33 -0500"
+    },
+    "done": true
+  },
+  "DataVersion": 4790
+}

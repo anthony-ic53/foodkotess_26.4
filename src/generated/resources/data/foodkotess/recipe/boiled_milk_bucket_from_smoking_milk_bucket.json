@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "experience": 0.35,
+  "group": "milk_bucket",
+  "ingredient": "minecraft:milk_bucket",
+  "result": {
+    "id": "foodkotess:boiled_milk_bucket"
+  }
+}

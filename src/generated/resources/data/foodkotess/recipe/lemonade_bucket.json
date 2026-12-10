@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:lime_extract",
+    "minecraft:water_bucket",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "foodkotess:lemonade_bucket"
+  }
+}

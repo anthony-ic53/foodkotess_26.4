@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:oil_bottle",
+    "foodkotess:lime",
+    "#minecraft:eggs",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "foodkotess:mayo_bottle"
+  }
+}

@@ -1,0 +1,36 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"4": "foodkotess:block/yuca_crop_stage3",
+		"particle": "foodkotess:block/yuca_crop_stage3"
+	},
+	"elements": [
+		{
+			"from": [3, 0, 8],
+			"to": [13, 16, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 8]},
+			"faces": {
+				"north": {"uv": [3, 0, 13, 16], "texture": "#4"},
+				"east": {"uv": [0, 0, 2, 13], "texture": "#missing"},
+				"south": {"uv": [3, 0, 13, 16], "texture": "#4"},
+				"west": {"uv": [0, 0, 2, 13], "texture": "#missing"},
+				"up": {"uv": [0, 0, 12, 2], "texture": "#missing"},
+				"down": {"uv": [0, 0, 12, 2], "texture": "#missing"}
+			}
+		},
+		{
+			"from": [8, 0, 3],
+			"to": [8, 16, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 2, 13], "texture": "#missing"},
+				"east": {"uv": [3, 0, 13, 16], "texture": "#4"},
+				"south": {"uv": [0, 0, 2, 13], "texture": "#missing"},
+				"west": {"uv": [3, 0, 13, 16], "texture": "#4"},
+				"up": {"uv": [0, 0, 12, 2], "rotation": 270, "texture": "#missing"},
+				"down": {"uv": [0, 0, 12, 2], "rotation": 90, "texture": "#missing"}
+			}
+		}
+	]
+}

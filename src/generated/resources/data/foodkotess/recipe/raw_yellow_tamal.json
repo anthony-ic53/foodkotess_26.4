@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:tamal_dough",
+    "foodkotess:yellow_chili_paste",
+    "foodkotess:ground_panca_chili",
+    "minecraft:porkchop",
+    "foodkotess:plantain_leaves",
+    "foodkotess:plantain_leaves",
+    "foodkotess:plantain_leaves",
+    "minecraft:string"
+  ],
+  "result": {
+    "count": 3,
+    "id": "foodkotess:raw_yellow_tamal"
+  }
+}

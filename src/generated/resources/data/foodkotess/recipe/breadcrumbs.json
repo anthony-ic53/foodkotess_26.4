@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bread"
+  ],
+  "result": {
+    "id": "foodkotess:breadcrumbs"
+  }
+}

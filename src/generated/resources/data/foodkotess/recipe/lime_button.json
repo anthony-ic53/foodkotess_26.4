@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "lime",
+  "ingredients": [
+    "foodkotess:lime_planks"
+  ],
+  "result": {
+    "id": "foodkotess:lime_button"
+  }
+}

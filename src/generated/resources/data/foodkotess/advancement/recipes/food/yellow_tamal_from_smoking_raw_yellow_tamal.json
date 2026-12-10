@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_yellow_tamal": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:raw_yellow_tamal"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:yellow_tamal_from_smoking_raw_yellow_tamal"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_yellow_tamal"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:yellow_tamal_from_smoking_raw_yellow_tamal"
+    ]
+  }
+}

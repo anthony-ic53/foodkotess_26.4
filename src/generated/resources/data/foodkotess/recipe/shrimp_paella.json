@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bowl",
+    "foodkotess:rice",
+    "foodkotess:salmorreta_bottle",
+    "foodkotess:cooked_shrimp",
+    "foodkotess:cooked_shrimp",
+    "foodkotess:clam",
+    "foodkotess:clam",
+    "#minecraft:squid_tubes",
+    "foodkotess:saffron"
+  ],
+  "result": {
+    "id": "foodkotess:shrimp_paella"
+  }
+}

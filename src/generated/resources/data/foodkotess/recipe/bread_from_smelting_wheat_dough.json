@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.35,
+  "group": "wheat_dough",
+  "ingredient": "foodkotess:wheat_dough",
+  "result": {
+    "id": "minecraft:bread"
+  }
+}

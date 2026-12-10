@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:porkchop",
+  "result": {
+    "count": 6,
+    "id": "foodkotess:ham"
+  }
+}

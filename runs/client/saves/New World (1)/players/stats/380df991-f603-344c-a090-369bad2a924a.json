@@ -1,0 +1,38 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "foodkotess:boiled_chicken": 1,
+      "foodkotess:cooking_pot": 8,
+      "minecraft:furnace": 4,
+      "minecraft:blast_furnace": 1
+    },
+    "minecraft:crafted": {
+      "foodkotess:boiled_chicken": 2,
+      "minecraft:air": 0
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 12850,
+      "minecraft:walk_one_cm": 7590,
+      "minecraft:leave_game": 7,
+      "minecraft:play_time": 12850,
+      "minecraft:jump": 34,
+      "minecraft:time_since_death": 12850,
+      "minecraft:interact_with_furnace": 40,
+      "minecraft:sprint_one_cm": 1240,
+      "minecraft:total_world_time": 13821,
+      "minecraft:fly_one_cm": 522,
+      "minecraft:crouch_one_cm": 7,
+      "minecraft:sneak_time": 60,
+      "minecraft:interact_with_blast_furnace": 3
+    },
+    "minecraft:picked_up": {
+      "minecraft:water_bucket": 1,
+      "minecraft:coal": 312,
+      "minecraft:chicken": 345,
+      "minecraft:bucket": 3,
+      "minecraft:cooked_chicken": 1,
+      "foodkotess:boiled_chicken": 22
+    }
+  },
+  "DataVersion": 4790
+}

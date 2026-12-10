@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_boiled_red_beans": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:boiled_red_beans"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:baleada"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wheat_tortilla": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:wheat_tortilla"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_boiled_red_beans",
+      "has_wheat_tortilla"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:baleada"
+    ]
+  }
+}

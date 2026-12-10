@@ -1,0 +1,45 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:stonecutter": 1,
+      "foodkotess:fried_chicken_pieces": 17,
+      "minecraft:crafting_table": 1,
+      "foodkotess:cooking_pot": 5,
+      "minecraft:furnace": 4,
+      "foodkotess:fried_chicken_breast_piece": 1,
+      "foodkotess:grated_cheese": 1,
+      "foodkotess:shredded_chicken": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:coal": 125,
+      "minecraft:bucket": 2,
+      "foodkotess:raw_pasta": 1,
+      "foodkotess:boiled_chicken": 3
+    },
+    "minecraft:crafted": {
+      "minecraft:cooked_chicken": 1,
+      "minecraft:air": 0
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 30309,
+      "minecraft:walk_one_cm": 5429,
+      "minecraft:leave_game": 5,
+      "minecraft:play_time": 30309,
+      "minecraft:jump": 60,
+      "minecraft:time_since_death": 30309,
+      "minecraft:drop": 1,
+      "minecraft:interact_with_furnace": 29,
+      "minecraft:sprint_one_cm": 1013,
+      "minecraft:total_world_time": 30589,
+      "minecraft:fly_one_cm": 2991,
+      "minecraft:crouch_one_cm": 13,
+      "minecraft:sneak_time": 10,
+      "minecraft:interact_with_stonecutter": 4
+    },
+    "minecraft:dropped": {
+      "foodkotess:raw_pasta": 1
+    }
+  },
+  "DataVersion": 4790
+}

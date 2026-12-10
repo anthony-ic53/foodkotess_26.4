@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:milanesa_napolitana",
+    "foodkotess:fries",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "foodkotess:milanesa_napolitana_with_fries"
+  }
+}

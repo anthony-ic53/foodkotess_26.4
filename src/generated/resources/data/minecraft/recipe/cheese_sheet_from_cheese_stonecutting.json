@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "foodkotess:cheese",
+  "result": {
+    "count": 6,
+    "id": "foodkotess:cheese_sheet"
+  }
+}

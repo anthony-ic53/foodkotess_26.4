@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bowl",
+    "foodkotess:ancho_chili",
+    "foodkotess:chipotle_chili",
+    "foodkotess:pasilla_chili",
+    "foodkotess:trail_mix",
+    "minecraft:cooked_chicken",
+    "foodkotess:tomato",
+    "foodkotess:onion",
+    "foodkotess:sesame"
+  ],
+  "result": {
+    "id": "foodkotess:chicken_mole"
+  }
+}

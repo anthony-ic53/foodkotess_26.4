@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:totopos_from_cooking_pot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tortilla_triangles": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:tortilla_triangles"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tortilla_triangles"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:totopos_from_cooking_pot"
+    ]
+  }
+}

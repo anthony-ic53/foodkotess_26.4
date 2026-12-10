@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.35,
+  "group": "flattened_corn_dough",
+  "ingredient": "foodkotess:flattened_corn_dough",
+  "result": {
+    "id": "foodkotess:corn_tortilla"
+  }
+}

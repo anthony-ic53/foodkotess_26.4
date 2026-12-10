@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_rice": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:raw_rice"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:rice_from_cooking_pot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_rice"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:rice_from_cooking_pot"
+    ]
+  }
+}

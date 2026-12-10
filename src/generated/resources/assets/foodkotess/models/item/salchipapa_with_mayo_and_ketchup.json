@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "foodkotess:item/salchipapa_with_mayo_and_ketchup"
+  }
+}

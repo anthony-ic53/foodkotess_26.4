@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ancho_chili": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:ancho_chili"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_guajillo_chili": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:guajillo_chili"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:chili_sauce_bottle"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_guajillo_chili",
+      "has_ancho_chili"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:chili_sauce_bottle"
+    ]
+  }
+}

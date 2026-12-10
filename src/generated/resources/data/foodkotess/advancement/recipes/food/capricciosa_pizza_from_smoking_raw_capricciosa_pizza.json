@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_capricciosa_pizza": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:raw_capricciosa_pizza"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:capricciosa_pizza_from_smoking_raw_capricciosa_pizza"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_capricciosa_pizza"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:capricciosa_pizza_from_smoking_raw_capricciosa_pizza"
+    ]
+  }
+}

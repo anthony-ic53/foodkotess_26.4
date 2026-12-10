@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "foodkotess:block/plantain_slab"
+    },
+    "type=double": {
+      "model": "foodkotess:block/plantain_planks"
+    },
+    "type=top": {
+      "model": "foodkotess:block/plantain_slab_top"
+    }
+  }
+}

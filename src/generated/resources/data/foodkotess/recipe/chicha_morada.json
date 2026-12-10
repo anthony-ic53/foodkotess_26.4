@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:purple_corn_water_bucket",
+    "foodkotess:lime_extract",
+    "minecraft:sugar",
+    "minecraft:bucket"
+  ],
+  "result": {
+    "id": "foodkotess:chicha_morada"
+  }
+}

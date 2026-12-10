@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:chicken_pieces",
+    "foodkotess:mustard_bottle",
+    "foodkotess:ground_panca_chili",
+    "foodkotess:wheat_flour"
+  ],
+  "result": {
+    "id": "foodkotess:sauced_chicken_pieces"
+  }
+}

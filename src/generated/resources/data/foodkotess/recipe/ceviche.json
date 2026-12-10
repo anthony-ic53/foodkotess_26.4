@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:cod",
+    "minecraft:cod",
+    "foodkotess:lime_extract",
+    "foodkotess:lime_extract",
+    "foodkotess:onion",
+    "foodkotess:baked_sweet_potato",
+    "foodkotess:coriander",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "foodkotess:ceviche"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_albacore_with_tomato_onion_and_green_bell_pepper_bucket": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:albacore_with_tomato_onion_and_green_bell_pepper_bucket"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:albacore_broth_bucket_from_smoking_albacore_with_tomato_onion_and_green_bell_pepper_bucket"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_albacore_with_tomato_onion_and_green_bell_pepper_bucket"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:albacore_broth_bucket_from_smoking_albacore_with_tomato_onion_and_green_bell_pepper_bucket"
+    ]
+  }
+}

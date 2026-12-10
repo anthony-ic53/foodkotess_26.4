@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "experience": 0.35,
+  "group": "ground_meat",
+  "ingredient": "foodkotess:ground_beef",
+  "result": {
+    "id": "foodkotess:cooked_ground_beef"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "plantain",
+  "ingredients": [
+    "foodkotess:plantain_log"
+  ],
+  "result": {
+    "count": 4,
+    "id": "foodkotess:plantain_planks"
+  }
+}

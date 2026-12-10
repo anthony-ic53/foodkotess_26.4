@@ -1,0 +1,9 @@
+{
+  "type": "foodkotess:frying_pot",
+  "category": "food",
+  "experience": 0.35,
+  "ingredient": "foodkotess:cut_potatoes",
+  "result": {
+    "id": "foodkotess:fries"
+  }
+}

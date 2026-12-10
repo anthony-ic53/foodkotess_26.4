@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:red_bell_pepper"
+  ],
+  "result": {
+    "id": "foodkotess:paprika"
+  }
+}

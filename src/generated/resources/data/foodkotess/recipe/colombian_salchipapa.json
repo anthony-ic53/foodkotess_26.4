@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:salchipapa_with_mayo_and_ketchup",
+    "foodkotess:grated_cheese",
+    "foodkotess:boiled_corn"
+  ],
+  "result": {
+    "id": "foodkotess:colombian_salchipapa"
+  }
+}

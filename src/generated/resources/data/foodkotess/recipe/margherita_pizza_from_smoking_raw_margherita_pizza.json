@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "experience": 0.35,
+  "group": "margherita_pizza",
+  "ingredient": "foodkotess:raw_margherita_pizza",
+  "result": {
+    "id": "foodkotess:margherita_pizza"
+  }
+}

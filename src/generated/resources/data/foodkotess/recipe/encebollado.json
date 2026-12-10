@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:albacore_broth_bucket",
+    "foodkotess:ground_panca_chili",
+    "foodkotess:baked_yuca",
+    "foodkotess:onion",
+    "foodkotess:coriander",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "foodkotess:encebollado"
+  }
+}

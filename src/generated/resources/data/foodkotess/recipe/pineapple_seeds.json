@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:pineapple"
+  ],
+  "result": {
+    "id": "foodkotess:pineapple_seeds"
+  }
+}

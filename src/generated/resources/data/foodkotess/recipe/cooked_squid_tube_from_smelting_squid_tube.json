@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.35,
+  "group": "squid_tube",
+  "ingredient": "foodkotess:squid_tube",
+  "result": {
+    "id": "foodkotess:cooked_squid_tube"
+  }
+}

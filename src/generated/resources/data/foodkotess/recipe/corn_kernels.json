@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:corn"
+  ],
+  "result": {
+    "id": "foodkotess:corn_kernels"
+  }
+}

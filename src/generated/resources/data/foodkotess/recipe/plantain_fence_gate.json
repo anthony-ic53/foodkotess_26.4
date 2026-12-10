@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "plantain",
+  "key": {
+    "#": "minecraft:stick",
+    "W": "foodkotess:plantain_planks"
+  },
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "result": {
+    "id": "foodkotess:plantain_fence_gate"
+  }
+}

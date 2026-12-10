@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "foodkotess:item/chicken_chaufa_with_sausage"
+  }
+}

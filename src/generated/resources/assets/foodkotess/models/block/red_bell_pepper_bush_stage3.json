@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "foodkotess:block/red_bell_pepper_bush_stage3"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "foodkotess:block/lime_planks",
+    "side": "foodkotess:block/lime_planks",
+    "top": "foodkotess:block/lime_planks"
+  }
+}

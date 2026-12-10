@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "experience": 0.35,
+  "group": "rice_and_sugar_in_milk_bowl",
+  "ingredient": "foodkotess:rice_and_sugar_in_milk_bowl",
+  "result": {
+    "id": "foodkotess:rice_pudding"
+  }
+}

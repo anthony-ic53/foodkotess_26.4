@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_chorizo": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:chorizo"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:cooked_chorizo_from_smoking_chorizo"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_chorizo"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:cooked_chorizo_from_smoking_chorizo"
+    ]
+  }
+}

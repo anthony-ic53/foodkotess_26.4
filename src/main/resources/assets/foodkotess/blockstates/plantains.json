@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "foodkotess:block/plantains"
+    },
+    "facing=south": {
+      "model": "foodkotess:block/plantains",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "foodkotess:block/plantains",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "foodkotess:block/plantains",
+      "y": 270
+    }
+  }
+}

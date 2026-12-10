@@ -1,0 +1,726 @@
+{
+  "resource_pack_name": "foodkotess_resource_pack",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "foodkotess:lime": {
+      "textures": "textures/items/lime"
+    },
+    "foodkotess:lime_extract": {
+      "textures": "textures/items/lime_extract"
+    },
+    "foodkotess:lemonade_bucket": {
+      "textures": "textures/items/lemonade_bucket"
+    },
+    "foodkotess:sweet_potato": {
+      "textures": "textures/items/sweet_potato"
+    },
+    "foodkotess:onion": {
+      "textures": "textures/items/onion"
+    },
+    "foodkotess:scallion": {
+      "textures": "textures/items/scallion"
+    },
+    "foodkotess:onion_seeds": {
+      "textures": "textures/items/onion_seeds"
+    },
+    "foodkotess:baked_sweet_potato": {
+      "textures": "textures/items/baked_sweet_potato"
+    },
+    "foodkotess:chili_pepper": {
+      "textures": "textures/items/chili_pepper"
+    },
+    "foodkotess:jalapeno": {
+      "textures": "textures/items/jalapeno"
+    },
+    "foodkotess:mirasol_pepper": {
+      "textures": "textures/items/mirasol_pepper"
+    },
+    "foodkotess:guajillo_chili": {
+      "textures": "textures/items/guajillo_chili"
+    },
+    "foodkotess:poblano_chili": {
+      "textures": "textures/items/poblano_chili"
+    },
+    "foodkotess:ancho_chili": {
+      "textures": "textures/items/ancho_chili"
+    },
+    "foodkotess:panca_chili": {
+      "textures": "textures/items/panca_chili"
+    },
+    "foodkotess:yellow_chili_pepper": {
+      "textures": "textures/items/yellow_chili_pepper"
+    },
+    "foodkotess:yellow_chili_paste": {
+      "textures": "textures/items/yellow_chili_paste"
+    },
+    "foodkotess:ground_panca_chili": {
+      "textures": "textures/items/ground_panca_chili"
+    },
+    "foodkotess:coriander": {
+      "textures": "textures/items/coriander"
+    },
+    "foodkotess:parsley": {
+      "textures": "textures/items/parsley"
+    },
+    "foodkotess:ceviche": {
+      "textures": "textures/items/ceviche"
+    },
+    "foodkotess:bad_ceviche": {
+      "textures": "textures/items/bad_ceviche"
+    },
+    "foodkotess:spicy_ceviche": {
+      "textures": "textures/items/spicy_ceviche"
+    },
+    "foodkotess:bad_spicy_ceviche": {
+      "textures": "textures/items/bad_spicy_ceviche"
+    },
+    "foodkotess:pineapple": {
+      "textures": "textures/items/pineapple"
+    },
+    "foodkotess:pineapple_seeds": {
+      "textures": "textures/items/pineapple_seeds"
+    },
+    "foodkotess:tomato": {
+      "textures": "textures/items/tomato"
+    },
+    "foodkotess:tomato_seeds": {
+      "textures": "textures/items/tomato_seeds"
+    },
+    "foodkotess:corn": {
+      "textures": "textures/items/corn"
+    },
+    "foodkotess:boiled_corn_on_the_cob": {
+      "textures": "textures/items/boiled_corn_on_the_cob"
+    },
+    "foodkotess:corn_kernels": {
+      "textures": "textures/items/corn_kernels"
+    },
+    "foodkotess:boiled_corn": {
+      "textures": "textures/items/boiled_corn"
+    },
+    "foodkotess:toasted_corn_kernels": {
+      "textures": "textures/items/toasted_corn_kernels"
+    },
+    "foodkotess:corn_flour": {
+      "textures": "textures/items/corn_flour"
+    },
+    "foodkotess:adobo_pork": {
+      "textures": "textures/items/adobo_pork"
+    },
+    "foodkotess:chili_adobo": {
+      "textures": "textures/items/chili_adobo"
+    },
+    "foodkotess:chili_sauce_bottle": {
+      "textures": "textures/items/chili_sauce_bottle"
+    },
+    "foodkotess:raw_trompo_al_pastor": {
+      "textures": "textures/items/raw_trompo_al_pastor"
+    },
+    "foodkotess:wheat_flour": {
+      "textures": "textures/items/wheat_flour"
+    },
+    "foodkotess:wheat_dough": {
+      "textures": "textures/items/wheat_dough"
+    },
+    "foodkotess:egg_dough": {
+      "textures": "textures/items/egg_dough"
+    },
+    "foodkotess:raw_pasta": {
+      "textures": "textures/items/raw_pasta"
+    },
+    "foodkotess:pasta": {
+      "textures": "textures/items/pasta"
+    },
+    "foodkotess:raw_lasagna_noodles": {
+      "textures": "textures/items/raw_lasagna_noodles"
+    },
+    "foodkotess:lasagna_noodles": {
+      "textures": "textures/items/lasagna_noodles"
+    },
+    "foodkotess:spaghetti": {
+      "textures": "textures/items/spaghetti"
+    },
+    "foodkotess:bechamel_sauce_bottle": {
+      "textures": "textures/items/bechamel_sauce_bottle"
+    },
+    "foodkotess:raw_lasagna": {
+      "textures": "textures/items/raw_lasagna"
+    },
+    "foodkotess:lasagna_slice": {
+      "textures": "textures/items/lasagna_slice"
+    },
+    "foodkotess:corn_dough": {
+      "textures": "textures/items/corn_dough"
+    },
+    "foodkotess:flattened_corn_dough": {
+      "textures": "textures/items/flattened_corn_dough"
+    },
+    "foodkotess:flattened_wheat_dough": {
+      "textures": "textures/items/flattened_wheat_dough"
+    },
+    "foodkotess:wheat_tortilla": {
+      "textures": "textures/items/wheat_tortilla"
+    },
+    "foodkotess:corn_tortilla": {
+      "textures": "textures/items/corn_tortilla"
+    },
+    "foodkotess:taco_al_pastor": {
+      "textures": "textures/items/taco_al_pastor"
+    },
+    "foodkotess:taco_al_pastor_with_sauce": {
+      "textures": "textures/items/taco_al_pastor_with_sauce"
+    },
+    "foodkotess:cuy": {
+      "textures": "textures/items/cuy"
+    },
+    "foodkotess:cooked_cuy": {
+      "textures": "textures/items/cooked_cuy"
+    },
+    "foodkotess:pepian_de_cuy": {
+      "textures": "textures/items/pepian_de_cuy"
+    },
+    "foodkotess:peanuts": {
+      "textures": "textures/items/peanuts"
+    },
+    "foodkotess:peanuts_in_shell": {
+      "textures": "textures/items/peanuts_in_shell"
+    },
+    "foodkotess:toasted_peanuts": {
+      "textures": "textures/items/toasted_peanuts"
+    },
+    "foodkotess:ground_peanuts": {
+      "textures": "textures/items/ground_peanuts"
+    },
+    "foodkotess:cuy_spawn_egg": {
+      "textures": "textures/items/cuy_spawn_egg"
+    },
+    "foodkotess:cat_cookie": {
+      "textures": "textures/items/cat_cookie"
+    },
+    "foodkotess:cat_cookie_packet": {
+      "textures": "textures/items/cat_cookie_packet"
+    },
+    "foodkotess:oil_bottle": {
+      "textures": "textures/items/oil_bottle"
+    },
+    "foodkotess:mayo_bottle": {
+      "textures": "textures/items/mayo_bottle"
+    },
+    "foodkotess:chili_powder": {
+      "textures": "textures/items/chili_powder"
+    },
+    "foodkotess:rennet": {
+      "textures": "textures/items/rennet"
+    },
+    "foodkotess:cheese": {
+      "textures": "textures/items/cheese"
+    },
+    "foodkotess:grated_cheese": {
+      "textures": "textures/items/grated_cheese"
+    },
+    "foodkotess:boiled_milk_bucket": {
+      "textures": "textures/items/boiled_milk_bucket"
+    },
+    "foodkotess:elote": {
+      "textures": "textures/items/elote"
+    },
+    "foodkotess:boiled_egg": {
+      "textures": "textures/items/boiled_egg"
+    },
+    "foodkotess:boiled_chicken": {
+      "textures": "textures/items/boiled_chicken"
+    },
+    "foodkotess:shredded_chicken": {
+      "textures": "textures/items/shredded_chicken"
+    },
+    "foodkotess:aji_de_pollo": {
+      "textures": "textures/items/aji_de_pollo"
+    },
+    "foodkotess:mustard_plant": {
+      "textures": "textures/items/mustard_plant"
+    },
+    "foodkotess:mustard_seeds": {
+      "textures": "textures/items/mustard_seeds"
+    },
+    "foodkotess:mustard_bottle": {
+      "textures": "textures/items/mustard_bottle"
+    },
+    "foodkotess:ketchup_bottle": {
+      "textures": "textures/items/ketchup_bottle"
+    },
+    "foodkotess:yellow_chili_sauce_bottle": {
+      "textures": "textures/items/yellow_chili_sauce_bottle"
+    },
+    "foodkotess:oil_bucket": {
+      "textures": "textures/items/oil_bucket"
+    },
+    "foodkotess:cut_potatoes": {
+      "textures": "textures/items/cut_potatoes"
+    },
+    "foodkotess:fries": {
+      "textures": "textures/items/fries"
+    },
+    "foodkotess:chicken_pieces": {
+      "textures": "textures/items/chicken_pieces"
+    },
+    "foodkotess:sauced_chicken_pieces": {
+      "textures": "textures/items/sauced_chicken_pieces"
+    },
+    "foodkotess:breaded_chicken_pieces": {
+      "textures": "textures/items/breaded_chicken_pieces"
+    },
+    "foodkotess:fried_chicken_pieces": {
+      "textures": "textures/items/fried_chicken_pieces"
+    },
+    "foodkotess:fried_chicken_breast_piece": {
+      "textures": "textures/items/fried_chicken_breast_piece"
+    },
+    "foodkotess:broaster_chicken_breast_piece": {
+      "textures": "textures/items/broaster_chicken_breast_piece"
+    },
+    "foodkotess:broaster_chicken_breast_piece_with_mayo": {
+      "textures": "textures/items/broaster_chicken_breast_piece_with_mayo"
+    },
+    "foodkotess:broaster_chicken_breast_piece_with_all_the_sauces": {
+      "textures": "textures/items/broaster_chicken_breast_piece_with_all_the_sauces"
+    },
+    "foodkotess:broaster_chicken_breast_piece_with_all_the_sauces_without_chili": {
+      "textures": "textures/items/broaster_chicken_breast_piece_with_all_the_sauces_without_chili"
+    },
+    "foodkotess:fried_chicken_leg_piece": {
+      "textures": "textures/items/fried_chicken_leg_piece"
+    },
+    "foodkotess:broaster_chicken_leg_piece": {
+      "textures": "textures/items/broaster_chicken_leg_piece"
+    },
+    "foodkotess:broaster_chicken_leg_piece_with_mayo": {
+      "textures": "textures/items/broaster_chicken_leg_piece_with_mayo"
+    },
+    "foodkotess:broaster_chicken_leg_piece_with_all_the_sauces": {
+      "textures": "textures/items/broaster_chicken_leg_piece_with_all_the_sauces"
+    },
+    "foodkotess:broaster_chicken_leg_piece_with_all_the_sauces_without_chili": {
+      "textures": "textures/items/broaster_chicken_leg_piece_with_all_the_sauces_without_chili"
+    },
+    "foodkotess:fried_chicken_thigh_piece": {
+      "textures": "textures/items/fried_chicken_thigh_piece"
+    },
+    "foodkotess:broaster_chicken_thigh_piece": {
+      "textures": "textures/items/broaster_chicken_thigh_piece"
+    },
+    "foodkotess:broaster_chicken_thigh_piece_with_mayo": {
+      "textures": "textures/items/broaster_chicken_thigh_piece_with_mayo"
+    },
+    "foodkotess:broaster_chicken_thigh_piece_with_all_the_sauces": {
+      "textures": "textures/items/broaster_chicken_thigh_piece_with_all_the_sauces"
+    },
+    "foodkotess:broaster_chicken_thigh_piece_with_all_the_sauces_without_chili": {
+      "textures": "textures/items/broaster_chicken_thigh_piece_with_all_the_sauces_without_chili"
+    },
+    "foodkotess:tia_veneno_broaster_chicken_breast_piece": {
+      "textures": "textures/items/tia_veneno_broaster_chicken_breast_piece"
+    },
+    "foodkotess:tia_veneno_broaster_chicken_breast_piece_with_mayo": {
+      "textures": "textures/items/tia_veneno_broaster_chicken_breast_piece_with_mayo"
+    },
+    "foodkotess:tia_veneno_broaster_chicken_breast_piece_with_all_the_sauces": {
+      "textures": "textures/items/tia_veneno_broaster_chicken_breast_piece_with_all_the_sauces"
+    },
+    "foodkotess:tia_veneno_broaster_chicken_breast_piece_with_all_the_sauces_without_chili": {
+      "textures": "textures/items/tia_veneno_broaster_chicken_breast_piece_with_all_the_sauces_without_chili"
+    },
+    "foodkotess:tia_veneno_broaster_chicken_leg_piece": {
+      "textures": "textures/items/tia_veneno_broaster_chicken_leg_piece"
+    },
+    "foodkotess:tia_veneno_broaster_chicken_leg_piece_with_mayo": {
+      "textures": "textures/items/tia_veneno_broaster_chicken_leg_piece_with_mayo"
+    },
+    "foodkotess:tia_veneno_broaster_chicken_leg_piece_with_all_the_sauces": {
+      "textures": "textures/items/tia_veneno_broaster_chicken_leg_piece_with_all_the_sauces"
+    },
+    "foodkotess:tia_veneno_broaster_chicken_leg_piece_with_all_the_sauces_without_chili": {
+      "textures": "textures/items/tia_veneno_broaster_chicken_leg_piece_with_all_the_sauces_without_chili"
+    },
+    "foodkotess:tia_veneno_broaster_chicken_thigh_piece": {
+      "textures": "textures/items/tia_veneno_broaster_chicken_thigh_piece"
+    },
+    "foodkotess:tia_veneno_broaster_chicken_thigh_piece_with_mayo": {
+      "textures": "textures/items/tia_veneno_broaster_chicken_thigh_piece_with_mayo"
+    },
+    "foodkotess:tia_veneno_broaster_chicken_thigh_piece_with_all_the_sauces": {
+      "textures": "textures/items/tia_veneno_broaster_chicken_thigh_piece_with_all_the_sauces"
+    },
+    "foodkotess:tia_veneno_broaster_chicken_thigh_piece_with_all_the_sauces_without_chili": {
+      "textures": "textures/items/tia_veneno_broaster_chicken_thigh_piece_with_all_the_sauces_without_chili"
+    },
+    "foodkotess:tia_veneno_hair": {
+      "textures": "textures/items/tia_veneno_hair"
+    },
+    "foodkotess:cabbage_seeds": {
+      "textures": "textures/items/cabbage_seeds"
+    },
+    "foodkotess:cabbage": {
+      "textures": "textures/items/cabbage"
+    },
+    "foodkotess:cut_cabbage": {
+      "textures": "textures/items/cut_cabbage"
+    },
+    "foodkotess:lettuce_seeds": {
+      "textures": "textures/items/lettuce_seeds"
+    },
+    "foodkotess:lettuce": {
+      "textures": "textures/items/lettuce"
+    },
+    "foodkotess:cut_lettuce": {
+      "textures": "textures/items/cut_lettuce"
+    },
+    "foodkotess:radish_seeds": {
+      "textures": "textures/items/radish_seeds"
+    },
+    "foodkotess:radish": {
+      "textures": "textures/items/radish"
+    },
+    "foodkotess:guajillo_chili_sauce": {
+      "textures": "textures/items/guajillo_chili_sauce"
+    },
+    "foodkotess:pozole_with_cabbage": {
+      "textures": "textures/items/pozole_with_cabbage"
+    },
+    "foodkotess:pozole_with_lettuce": {
+      "textures": "textures/items/pozole_with_lettuce"
+    },
+    "foodkotess:plantain": {
+      "textures": "textures/items/plantain"
+    },
+    "foodkotess:fried_plantain": {
+      "textures": "textures/items/fried_plantain"
+    },
+    "foodkotess:boiled_porkchop": {
+      "textures": "textures/items/boiled_porkchop"
+    },
+    "foodkotess:chicharron": {
+      "textures": "textures/items/chicharron"
+    },
+    "foodkotess:chorizo": {
+      "textures": "textures/items/chorizo"
+    },
+    "foodkotess:cooked_chorizo": {
+      "textures": "textures/items/cooked_chorizo"
+    },
+    "foodkotess:bean_pod": {
+      "textures": "textures/items/bean_pod"
+    },
+    "foodkotess:red_beans": {
+      "textures": "textures/items/red_beans"
+    },
+    "foodkotess:boiled_red_beans": {
+      "textures": "textures/items/boiled_red_beans"
+    },
+    "foodkotess:fried_egg": {
+      "textures": "textures/items/fried_egg"
+    },
+    "foodkotess:ground_beef": {
+      "textures": "textures/items/ground_beef"
+    },
+    "foodkotess:cooked_ground_beef": {
+      "textures": "textures/items/cooked_ground_beef"
+    },
+    "foodkotess:raw_meatball": {
+      "textures": "textures/items/raw_meatball"
+    },
+    "foodkotess:meatball": {
+      "textures": "textures/items/meatball"
+    },
+    "foodkotess:meat_sauce": {
+      "textures": "textures/items/meat_sauce"
+    },
+    "foodkotess:rice_seeds": {
+      "textures": "textures/items/rice_seeds"
+    },
+    "foodkotess:raw_rice": {
+      "textures": "textures/items/raw_rice"
+    },
+    "foodkotess:rice": {
+      "textures": "textures/items/rice"
+    },
+    "foodkotess:avocado_seed": {
+      "textures": "textures/items/avocado_seed"
+    },
+    "foodkotess:avocado": {
+      "textures": "textures/items/avocado"
+    },
+    "foodkotess:arepa": {
+      "textures": "textures/items/arepa"
+    },
+    "foodkotess:bandeja_paisa": {
+      "textures": "textures/items/bandeja_paisa"
+    },
+    "foodkotess:bandeja_paisa_with_arepa": {
+      "textures": "textures/items/bandeja_paisa_with_arepa"
+    },
+    "foodkotess:sausage": {
+      "textures": "textures/items/sausage"
+    },
+    "foodkotess:cooked_sausage": {
+      "textures": "textures/items/cooked_sausage"
+    },
+    "foodkotess:salchipapa": {
+      "textures": "textures/items/salchipapa"
+    },
+    "foodkotess:salchipapa_with_mayo": {
+      "textures": "textures/items/salchipapa_with_mayo"
+    },
+    "foodkotess:salchipapa_with_mayo_and_ketchup": {
+      "textures": "textures/items/salchipapa_with_mayo_and_ketchup"
+    },
+    "foodkotess:colombian_salchipapa": {
+      "textures": "textures/items/colombian_salchipapa"
+    },
+    "foodkotess:tomato_sauce_bottle": {
+      "textures": "textures/items/tomato_sauce_bottle"
+    },
+    "foodkotess:ham": {
+      "textures": "textures/items/ham"
+    },
+    "foodkotess:breadcrumbs": {
+      "textures": "textures/items/breadcrumbs"
+    },
+    "foodkotess:floured_beef": {
+      "textures": "textures/items/floured_beef"
+    },
+    "foodkotess:beef_dipped_in_egg": {
+      "textures": "textures/items/beef_dipped_in_egg"
+    },
+    "foodkotess:breaded_beef": {
+      "textures": "textures/items/breaded_beef"
+    },
+    "foodkotess:milanesa": {
+      "textures": "textures/items/milanesa"
+    },
+    "foodkotess:milanesa_napolitana": {
+      "textures": "textures/items/milanesa_napolitana"
+    },
+    "foodkotess:milanesa_napolitana_with_fries": {
+      "textures": "textures/items/milanesa_napolitana_with_fries"
+    },
+    "foodkotess:black_beer_bottle": {
+      "textures": "textures/items/black_beer_bottle"
+    },
+    "foodkotess:soja_sauce_bottle": {
+      "textures": "textures/items/soja_sauce_bottle"
+    },
+    "foodkotess:rosemary": {
+      "textures": "textures/items/rosemary"
+    },
+    "foodkotess:rosemary_plant": {
+      "textures": "textures/items/rosemary_plant"
+    },
+    "foodkotess:rosemary_flowers": {
+      "textures": "textures/items/rosemary_flowers"
+    },
+    "foodkotess:marinated_chicken": {
+      "textures": "textures/items/marinated_chicken"
+    },
+    "foodkotess:rotisserie_chicken": {
+      "textures": "textures/items/rotisserie_chicken"
+    },
+    "foodkotess:rotisserie_chicken_breast_piece": {
+      "textures": "textures/items/rotisserie_chicken_breast_piece"
+    },
+    "foodkotess:rotisserie_chicken_breast_piece_with_fries": {
+      "textures": "textures/items/rotisserie_chicken_breast_piece_with_fries"
+    },
+    "foodkotess:rotisserie_chicken_breast_piece_with_fries_with_mayo": {
+      "textures": "textures/items/rotisserie_chicken_breast_piece_with_fries_with_mayo"
+    },
+    "foodkotess:rotisserie_chicken_breast_piece_with_fries_with_all_the_sauces_without_chili": {
+      "textures": "textures/items/rotisserie_chicken_breast_piece_with_fries_with_all_the_sauces_without_chili"
+    },
+    "foodkotess:rotisserie_chicken_breast_piece_with_fries_with_all_the_sauces": {
+      "textures": "textures/items/rotisserie_chicken_breast_piece_with_fries_with_all_the_sauces"
+    },
+    "foodkotess:rotisserie_chicken_leg_piece": {
+      "textures": "textures/items/rotisserie_chicken_leg_piece"
+    },
+    "foodkotess:rotisserie_chicken_leg_piece_with_fries": {
+      "textures": "textures/items/rotisserie_chicken_leg_piece_with_fries"
+    },
+    "foodkotess:rotisserie_chicken_leg_piece_with_fries_with_mayo": {
+      "textures": "textures/items/rotisserie_chicken_leg_piece_with_fries_with_mayo"
+    },
+    "foodkotess:rotisserie_chicken_leg_piece_with_fries_with_all_the_sauces_without_chili": {
+      "textures": "textures/items/rotisserie_chicken_leg_piece_with_fries_with_all_the_sauces_without_chili"
+    },
+    "foodkotess:rotisserie_chicken_leg_piece_with_fries_with_all_the_sauces": {
+      "textures": "textures/items/rotisserie_chicken_leg_piece_with_fries_with_all_the_sauces"
+    },
+    "foodkotess:rice_and_sugar_in_milk_bowl": {
+      "textures": "textures/items/rice_and_sugar_in_milk_bowl"
+    },
+    "foodkotess:rice_pudding": {
+      "textures": "textures/items/rice_pudding"
+    },
+    "foodkotess:purple_corn": {
+      "textures": "textures/items/purple_corn"
+    },
+    "foodkotess:purple_corn_kernels": {
+      "textures": "textures/items/purple_corn_kernels"
+    },
+    "foodkotess:purple_corn_and_pineapple_in_a_water_bucket": {
+      "textures": "textures/items/purple_corn_and_pineapple_in_a_water_bucket"
+    },
+    "foodkotess:purple_corn_and_pineapple_in_a_bucket": {
+      "textures": "textures/items/purple_corn_and_pineapple_in_a_bucket"
+    },
+    "foodkotess:purple_corn_water_bucket": {
+      "textures": "textures/items/purple_corn_water_bucket"
+    },
+    "foodkotess:chicha_morada": {
+      "textures": "textures/items/chicha_morada"
+    },
+    "foodkotess:cut_sweet_potato": {
+      "textures": "textures/items/cut_sweet_potato"
+    },
+    "foodkotess:sweet_potato_chips": {
+      "textures": "textures/items/sweet_potato_chips"
+    },
+    "foodkotess:sweet_potato_flour": {
+      "textures": "textures/items/sweet_potato_flour"
+    },
+    "foodkotess:mazamorra_morada": {
+      "textures": "textures/items/mazamorra_morada"
+    },
+    "foodkotess:combinado": {
+      "textures": "textures/items/combinado"
+    },
+    "foodkotess:chicharron_sandwich": {
+      "textures": "textures/items/chicharron_sandwich"
+    },
+    "foodkotess:albacore": {
+      "textures": "textures/items/albacore"
+    },
+    "foodkotess:cooked_albacore": {
+      "textures": "textures/items/cooked_albacore"
+    },
+    "foodkotess:albacore_bucket": {
+      "textures": "textures/items/albacore_bucket"
+    },
+    "foodkotess:albacore_with_tomato_onion_and_green_bell_pepper_bucket": {
+      "textures": "textures/items/albacore_with_tomato_onion_and_green_bell_pepper_bucket"
+    },
+    "foodkotess:albacore_broth_bucket": {
+      "textures": "textures/items/albacore_broth_bucket"
+    },
+    "foodkotess:green_bell_pepper": {
+      "textures": "textures/items/green_bell_pepper"
+    },
+    "foodkotess:yuca": {
+      "textures": "textures/items/yuca"
+    },
+    "foodkotess:baked_yuca": {
+      "textures": "textures/items/baked_yuca"
+    },
+    "foodkotess:encebollado": {
+      "textures": "textures/items/encebollado"
+    },
+    "foodkotess:baleada": {
+      "textures": "textures/items/baleada"
+    },
+    "foodkotess:ginger": {
+      "textures": "textures/items/ginger"
+    },
+    "foodkotess:chaufa": {
+      "textures": "textures/items/chaufa"
+    },
+    "foodkotess:chicken_chaufa": {
+      "textures": "textures/items/chicken_chaufa"
+    },
+    "foodkotess:pork_chaufa": {
+      "textures": "textures/items/pork_chaufa"
+    },
+    "foodkotess:chicken_chaufa_with_sausage": {
+      "textures": "textures/items/chicken_chaufa_with_sausage"
+    },
+    "foodkotess:pork_chaufa_with_sausage": {
+      "textures": "textures/items/pork_chaufa_with_sausage"
+    },
+    "foodkotess:broaster_mostrito": {
+      "textures": "textures/items/broaster_mostrito"
+    },
+    "foodkotess:rotisserie_mostrito": {
+      "textures": "textures/items/rotisserie_mostrito"
+    },
+    "foodkotess:turkey": {
+      "textures": "textures/items/turkey"
+    },
+    "foodkotess:cooked_turkey": {
+      "textures": "textures/items/cooked_turkey"
+    },
+    "foodkotess:butter": {
+      "textures": "textures/items/butter"
+    },
+    "foodkotess:adobo_turkey": {
+      "textures": "textures/items/adobo_turkey"
+    },
+    "foodkotess:buttered_turkey": {
+      "textures": "textures/items/buttered_turkey"
+    },
+    "foodkotess:blonde_beer_bottle": {
+      "textures": "textures/items/blonde_beer_bottle"
+    },
+    "foodkotess:turkey_spawn_egg": {
+      "textures": "textures/items/turkey_spawn_egg"
+    },
+    "foodkotess:hot_dog": {
+      "textures": "textures/items/hot_dog"
+    },
+    "foodkotess:hot_dog_with_mustard": {
+      "textures": "textures/items/hot_dog_with_mustard"
+    },
+    "foodkotess:completo": {
+      "textures": "textures/items/completo"
+    },
+    "foodkotess:corn_leaf": {
+      "textures": "textures/items/corn_leaf"
+    },
+    "foodkotess:corn_husk": {
+      "textures": "textures/items/corn_husk"
+    },
+    "foodkotess:pork_lard": {
+      "textures": "textures/items/pork_lard"
+    },
+    "foodkotess:diced_pork": {
+      "textures": "textures/items/diced_pork"
+    },
+    "foodkotess:green_tomato": {
+      "textures": "textures/items/green_tomato"
+    },
+    "foodkotess:green_tomato_seeds": {
+      "textures": "textures/items/green_tomato_seeds"
+    },
+    "foodkotess:green_sauce_bottle": {
+      "textures": "textures/items/green_sauce_bottle"
+    },
+    "foodkotess:tamal_dough": {
+      "textures": "textures/items/tamal_dough"
+    },
+    "foodkotess:raw_green_tamal": {
+      "textures": "textures/items/raw_green_tamal"
+    },
+    "foodkotess:raw_red_tamal": {
+      "textures": "textures/items/raw_red_tamal"
+    },
+    "foodkotess:raw_yellow_tamal": {
+      "textures": "textures/items/raw_yellow_tamal"
+    },
+    "foodkotess:green_tamal": {
+      "textures": "textures/items/green_tamal"
+    },
+    "foodkotess:red_tamal": {
+      "textures": "textures/items/red_tamal"
+    },
+    "foodkotess:yellow_tamal": {
+      "textures": "textures/items/yellow_tamal"
+    }
+  }
+}

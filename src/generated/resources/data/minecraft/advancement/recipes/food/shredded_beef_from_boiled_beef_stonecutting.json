@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_boiled_beef": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:boiled_beef"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:shredded_beef_from_boiled_beef_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_boiled_beef"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:shredded_beef_from_boiled_beef_stonecutting"
+    ]
+  }
+}

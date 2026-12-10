@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:rotisserie_chicken_leg_piece_with_fries",
+    "foodkotess:mayo_bottle",
+    "foodkotess:ketchup_bottle",
+    "foodkotess:mustard_bottle",
+    "foodkotess:yellow_chili_sauce_bottle"
+  ],
+  "result": {
+    "id": "foodkotess:rotisserie_chicken_leg_piece_with_fries_with_all_the_sauces"
+  }
+}

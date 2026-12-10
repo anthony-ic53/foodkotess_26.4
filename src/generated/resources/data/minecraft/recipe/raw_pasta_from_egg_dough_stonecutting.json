@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "foodkotess:egg_dough",
+  "result": {
+    "count": 3,
+    "id": "foodkotess:raw_pasta"
+  }
+}

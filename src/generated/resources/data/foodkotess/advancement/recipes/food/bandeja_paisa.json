@@ -1,0 +1,109 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_avocado": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:avocado"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_boiled_red_beans": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:boiled_red_beans"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_chicharron": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:chicharron"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_cooked_chorizo": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:cooked_chorizo"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_cooked_ground_meet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:cooked_ground_beef"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_fried_egg": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:fried_egg"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_fried_plantain": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:fried_plantain"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_rice": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:rice"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:bandeja_paisa"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_rice",
+      "has_boiled_red_beans",
+      "has_cooked_ground_meet",
+      "has_fried_egg",
+      "has_fried_plantain",
+      "has_cooked_chorizo",
+      "has_chicharron",
+      "has_avocado"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:bandeja_paisa"
+    ]
+  }
+}

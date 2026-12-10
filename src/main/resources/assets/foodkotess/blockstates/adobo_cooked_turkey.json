@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "slices=0": { "model": "foodkotess:block/adobo_cooked_turkey0" },
+    "slices=1": { "model": "foodkotess:block/adobo_cooked_turkey1" },
+    "slices=2": { "model": "foodkotess:block/adobo_cooked_turkey2" },
+    "slices=3": { "model": "foodkotess:block/adobo_cooked_turkey3" },
+    "slices=4": { "model": "foodkotess:block/adobo_cooked_turkey4" },
+    "slices=5": { "model": "foodkotess:block/adobo_cooked_turkey5" }
+  }
+}

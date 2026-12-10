@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "foodkotess:block/grapes_block" },
+    "facing=south": { "model": "foodkotess:block/grapes_block", "y": 180 },
+    "facing=west":  { "model": "foodkotess:block/grapes_block", "y": 270 },
+    "facing=east":  { "model": "foodkotess:block/grapes_block", "y": 90 }
+  }
+}

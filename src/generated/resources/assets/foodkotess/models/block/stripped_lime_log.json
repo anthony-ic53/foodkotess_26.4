@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "foodkotess:block/stripped_lime_log_top",
+    "side": "foodkotess:block/stripped_lime_log"
+  }
+}

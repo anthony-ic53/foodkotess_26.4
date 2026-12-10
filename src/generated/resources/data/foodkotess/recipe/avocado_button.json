@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "avocado",
+  "ingredients": [
+    "foodkotess:avocado_planks"
+  ],
+  "result": {
+    "id": "foodkotess:avocado_button"
+  }
+}

@@ -1,0 +1,25 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"3": "foodkotess:block/lasagna_inside",
+		"bottom": "foodkotess:block/lasagna_bottom",
+		"top": "foodkotess:block/lasagna_top",
+		"particle": "foodkotess:block/lasagna_side",
+		"side": "foodkotess:block/lasagna_side"
+	},
+	"elements": [
+		{
+			"from": [1, 0, 8],
+			"to": [15, 8, 15],
+			"faces": {
+				"north": {"uv": [1, 8, 15, 16], "texture": "#3"},
+				"east": {"uv": [1, 8, 8, 16], "texture": "#side"},
+				"south": {"uv": [1, 8, 15, 16], "texture": "#side"},
+				"west": {"uv": [8, 8, 15, 16], "texture": "#side"},
+				"up": {"uv": [1, 8, 15, 15], "texture": "#top"},
+				"down": {"uv": [8, 1, 15, 8], "texture": "#bottom", "cullface": "down"}
+			}
+		}
+	]
+}

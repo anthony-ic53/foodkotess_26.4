@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "foodkotess:block/avocado_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "foodkotess:block/avocado_wood"
+    },
+    "axis=z": {
+      "model": "foodkotess:block/avocado_wood",
+      "x": 90
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "foodkotess:item/rotisserie_chicken_leg_piece_with_fries_with_all_the_sauces_without_chili"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "foodkotess:item/rice_and_sugar_in_milk_bowl"
+  }
+}

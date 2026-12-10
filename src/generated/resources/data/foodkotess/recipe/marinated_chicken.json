@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:chicken",
+    "foodkotess:black_beer_bottle",
+    "foodkotess:soja_sauce_bottle",
+    "foodkotess:rosemary"
+  ],
+  "result": {
+    "id": "foodkotess:marinated_chicken"
+  }
+}

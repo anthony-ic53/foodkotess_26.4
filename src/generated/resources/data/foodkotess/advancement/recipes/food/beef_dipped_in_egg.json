@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_floured_beef": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:floured_beef"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:beef_dipped_in_egg"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_floured_beef"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:beef_dipped_in_egg"
+    ]
+  }
+}

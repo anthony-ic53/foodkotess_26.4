@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:poblano_chili",
+    "foodkotess:green_tomato",
+    "foodkotess:onion",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "foodkotess:poblano_chili_sauce"
+  }
+}

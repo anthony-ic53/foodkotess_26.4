@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "experience": 0.35,
+  "group": "raw_yellow_tamal",
+  "ingredient": "foodkotess:raw_yellow_tamal",
+  "result": {
+    "id": "foodkotess:yellow_tamal"
+  }
+}

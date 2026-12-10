@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "foodkotess:block/almond_log",
+    "side": "foodkotess:block/almond_log"
+  }
+}

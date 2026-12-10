@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.35,
+  "group": "cut_sweet_potatoes",
+  "ingredient": "foodkotess:cut_sweet_potato",
+  "result": {
+    "id": "foodkotess:sweet_potato_chips"
+  }
+}

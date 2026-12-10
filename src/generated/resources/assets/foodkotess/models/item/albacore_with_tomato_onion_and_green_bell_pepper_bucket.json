@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "foodkotess:item/albacore_with_tomato_onion_and_green_bell_pepper_bucket"
+  }
+}

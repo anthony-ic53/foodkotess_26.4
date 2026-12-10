@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_panca_chili": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:panca_chili"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:ground_panca_chili"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_panca_chili"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:ground_panca_chili"
+    ]
+  }
+}

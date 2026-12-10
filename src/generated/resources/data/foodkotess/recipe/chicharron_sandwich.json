@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bread",
+    "foodkotess:chicharron",
+    "foodkotess:sweet_potato_chips",
+    "foodkotess:onion",
+    "foodkotess:lime_extract"
+  ],
+  "result": {
+    "id": "foodkotess:chicharron_sandwich"
+  }
+}

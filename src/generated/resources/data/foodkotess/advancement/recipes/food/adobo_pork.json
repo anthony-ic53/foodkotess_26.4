@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_chili_adobo": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:chili_adobo"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:adobo_pork"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_chili_adobo"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:adobo_pork"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "foodkotess:block/jalapeno_bush_stage1"
+  }
+}

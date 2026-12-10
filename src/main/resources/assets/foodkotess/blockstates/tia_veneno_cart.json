@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "foodkotess:block/tia_veneno_cart"
+    },
+    "facing=south": {
+      "model": "foodkotess:block/tia_veneno_cart",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "foodkotess:block/tia_veneno_cart",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "foodkotess:block/tia_veneno_cart",
+      "y": 270
+    }
+  }
+}

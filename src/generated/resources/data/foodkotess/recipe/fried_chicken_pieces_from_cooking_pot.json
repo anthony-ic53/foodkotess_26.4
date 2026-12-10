@@ -1,0 +1,9 @@
+{
+  "type": "foodkotess:frying_pot",
+  "category": "food",
+  "experience": 0.35,
+  "ingredient": "foodkotess:breaded_chicken_pieces",
+  "result": {
+    "id": "foodkotess:fried_chicken_pieces"
+  }
+}

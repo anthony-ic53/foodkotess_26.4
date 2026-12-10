@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lasagna_noodles": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:lasagna_noodles"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:raw_lasagna"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_lasagna_noodles"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:raw_lasagna"
+    ]
+  }
+}

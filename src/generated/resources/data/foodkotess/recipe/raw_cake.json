@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": "minecraft:milk_bucket",
+    "B": "minecraft:sweet_berries",
+    "C": "foodkotess:wheat_flour",
+    "E": "#minecraft:eggs",
+    "S": "minecraft:sugar"
+  },
+  "pattern": [
+    "ABA",
+    "SES",
+    "CCC"
+  ],
+  "result": {
+    "id": "foodkotess:raw_cake"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-06-07 23:37:41 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-06-07 23:37:42 -0500"
+    },
+    "done": false
+  },
+  "minecraft:recipes/food/cooked_chicken_from_campfire_cooking": {
+    "criteria": {
+      "has_chicken": "2026-06-08 00:18:54 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken": {
+    "criteria": {
+      "has_chicken": "2026-06-08 00:18:54 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/chicken_pieces": {
+    "criteria": {
+      "has_chicken": "2026-06-08 00:18:54 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_smoking": {
+    "criteria": {
+      "has_chicken": "2026-06-08 00:18:54 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coal_block": {
+    "criteria": {
+      "has_coal": "2026-06-08 00:18:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_coal": "2026-06-08 00:18:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/cauldron": {
+    "criteria": {
+      "has_water_bucket": "2026-06-08 00:18:58 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/shredded_chicken_from_boiled_chicken_stonecutting": {
+    "criteria": {
+      "has_boiled_chicken": "2026-06-08 00:19:10 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-06-08 00:20:32 -0500"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-06-08 00:20:39 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/smoker": {
+    "criteria": {
+      "has_furnace": "2026-06-08 00:42:10 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/marinated_chicken": {
+    "criteria": {
+      "has_chicken": "2026-06-08 01:08:09 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/boiled_chicken_from_cooking_pot": {
+    "criteria": {
+      "has_chicken": "2026-06-08 01:08:09 -0500"
+    },
+    "done": true
+  },
+  "DataVersion": 4790
+}

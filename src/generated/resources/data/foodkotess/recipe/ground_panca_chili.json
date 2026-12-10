@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:panca_chili"
+  ],
+  "result": {
+    "id": "foodkotess:ground_panca_chili"
+  }
+}

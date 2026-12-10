@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_flattened_wheat_dough": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:flattened_wheat_dough"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:wheat_tortilla_from_smelting_flattened_wheat_dough"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_flattened_wheat_dough"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:wheat_tortilla_from_smelting_flattened_wheat_dough"
+    ]
+  }
+}

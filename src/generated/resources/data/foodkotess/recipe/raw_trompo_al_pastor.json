@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:pineapple",
+    "minecraft:stick",
+    "foodkotess:adobo_pork"
+  ],
+  "result": {
+    "id": "foodkotess:raw_trompo_al_pastor"
+  }
+}

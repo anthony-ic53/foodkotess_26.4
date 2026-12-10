@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "foodkotess:block/panca_chili_bush_stage3"
+  }
+}

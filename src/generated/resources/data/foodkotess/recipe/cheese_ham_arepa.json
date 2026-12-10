@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:arepa",
+    "foodkotess:grated_cheese",
+    "foodkotess:ham"
+  ],
+  "result": {
+    "id": "foodkotess:cheese_ham_arepa"
+  }
+}

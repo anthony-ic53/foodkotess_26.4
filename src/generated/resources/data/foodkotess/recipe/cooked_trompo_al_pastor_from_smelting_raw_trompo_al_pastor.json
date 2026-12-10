@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.35,
+  "group": "raw_trompo_al_pastor",
+  "ingredient": "foodkotess:raw_trompo_al_pastor",
+  "result": {
+    "id": "foodkotess:cooked_trompo_al_pastor"
+  }
+}

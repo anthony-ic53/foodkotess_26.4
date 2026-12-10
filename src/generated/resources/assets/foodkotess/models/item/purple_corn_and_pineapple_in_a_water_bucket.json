@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "foodkotess:item/purple_corn_and_pineapple_in_a_water_bucket"
+  }
+}

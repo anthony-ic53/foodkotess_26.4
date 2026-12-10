@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "foodkotess:clam": 1
+    },
+    "minecraft:used": {
+      "foodkotess:clam": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 91,
+      "minecraft:time_since_rest": 3752,
+      "minecraft:walk_one_cm": 328,
+      "minecraft:total_world_time": 1876,
+      "minecraft:fly_one_cm": 167022,
+      "minecraft:walk_under_water_one_cm": 2583,
+      "minecraft:walk_on_water_one_cm": 780,
+      "minecraft:sneak_time": 117,
+      "minecraft:play_time": 1876,
+      "minecraft:jump": 4,
+      "minecraft:time_since_death": 1876
+    }
+  },
+  "DataVersion": 4790
+}

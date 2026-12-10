@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_peanuts": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:peanuts"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:ground_peanuts"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_peanuts"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:ground_peanuts"
+    ]
+  }
+}

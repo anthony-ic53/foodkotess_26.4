@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.35,
+  "group": "flattened_wheat_dough",
+  "ingredient": "foodkotess:flattened_wheat_dough",
+  "result": {
+    "id": "foodkotess:wheat_tortilla"
+  }
+}

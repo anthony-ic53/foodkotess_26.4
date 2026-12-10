@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_meatball": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:raw_meatball"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:meatball_from_smoking_raw_meatball"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_meatball"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:meatball_from_smoking_raw_meatball"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_cake": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:raw_cake"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:cake_from_smelting_raw_cake"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_cake"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:cake_from_smelting_raw_cake"
+    ]
+  }
+}

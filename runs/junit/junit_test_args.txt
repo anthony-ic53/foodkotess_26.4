@@ -1,0 +1,6 @@
+--version
+26.1.2.29-beta
+--assetIndex
+asset-index
+--assetsDir
+C:\Users\Anthony\.gradle\caches\minecraft\assets

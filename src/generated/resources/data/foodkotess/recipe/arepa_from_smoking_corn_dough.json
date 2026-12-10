@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "experience": 0.35,
+  "group": "corn_dough",
+  "ingredient": "foodkotess:corn_dough",
+  "result": {
+    "id": "foodkotess:arepa"
+  }
+}

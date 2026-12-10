@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:stick",
+    "foodkotess:boiled_corn_on_the_cob",
+    "foodkotess:mayo_bottle",
+    "foodkotess:chili_powder",
+    "foodkotess:grated_cheese"
+  ],
+  "result": {
+    "id": "foodkotess:elote"
+  }
+}

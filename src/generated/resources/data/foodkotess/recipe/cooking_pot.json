@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:brick",
+    "C": "minecraft:campfire"
+  },
+  "pattern": [
+    "B B",
+    "BBB",
+    " C "
+  ],
+  "result": {
+    "id": "foodkotess:cooking_pot"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_adobo_pork": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:adobo_pork"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:raw_trompo_al_pastor"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_adobo_pork"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:raw_trompo_al_pastor"
+    ]
+  }
+}

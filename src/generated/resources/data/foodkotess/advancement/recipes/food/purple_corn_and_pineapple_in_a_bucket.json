@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:purple_corn_and_pineapple_in_a_bucket"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "purple_corn": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:purple_corn"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "purple_corn"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:purple_corn_and_pineapple_in_a_bucket"
+    ]
+  }
+}

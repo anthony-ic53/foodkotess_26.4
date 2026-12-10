@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:rice",
+    "foodkotess:ginger",
+    "foodkotess:soja_sauce_bottle",
+    "foodkotess:scallion",
+    "foodkotess:fried_egg",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "foodkotess:chaufa"
+  }
+}

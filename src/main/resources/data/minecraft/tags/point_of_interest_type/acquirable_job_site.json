@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "foodkotess:tia_veneno_poi",
+      "required": false
+    }
+  ]
+}

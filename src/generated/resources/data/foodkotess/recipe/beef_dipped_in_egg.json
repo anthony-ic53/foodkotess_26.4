@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:floured_beef",
+    "#minecraft:eggs",
+    "foodkotess:parsley"
+  ],
+  "result": {
+    "id": "foodkotess:beef_dipped_in_egg"
+  }
+}

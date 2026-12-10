@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:boiled_corn_on_the_cob"
+  ],
+  "result": {
+    "id": "foodkotess:boiled_corn"
+  }
+}

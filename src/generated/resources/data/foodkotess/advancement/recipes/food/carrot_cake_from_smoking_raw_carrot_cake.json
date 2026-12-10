@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_carrot_cake": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:raw_carrot_cake"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:carrot_cake_from_smoking_raw_carrot_cake"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_carrot_cake"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:carrot_cake_from_smoking_raw_carrot_cake"
+    ]
+  }
+}

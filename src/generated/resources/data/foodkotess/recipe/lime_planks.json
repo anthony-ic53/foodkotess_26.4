@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "lime",
+  "ingredients": [
+    "foodkotess:lime_log"
+  ],
+  "result": {
+    "count": 4,
+    "id": "foodkotess:lime_planks"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "values": [
+    "foodkotess:plantains",
+    "#minecraft:logs",
+    "#minecraft:planks",
+    "#minecraft:wooden_stairs",
+    "#minecraft:wooden_slabs",
+    "#minecraft:wooden_fences",
+    "#minecraft:fence_gates",
+    "#minecraft:wooden_buttons",
+    "#minecraft:wooden_pressure_plates"
+  ]
+}

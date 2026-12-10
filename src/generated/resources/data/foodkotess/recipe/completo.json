@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:hot_dog",
+    "foodkotess:tomato",
+    "foodkotess:avocado",
+    "foodkotess:mayo_bottle"
+  ],
+  "result": {
+    "id": "foodkotess:completo"
+  }
+}

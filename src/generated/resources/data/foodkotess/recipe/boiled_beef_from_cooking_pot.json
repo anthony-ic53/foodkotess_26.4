@@ -1,0 +1,9 @@
+{
+  "type": "foodkotess:cooking_pot",
+  "category": "food",
+  "experience": 0.35,
+  "ingredient": "minecraft:beef",
+  "result": {
+    "id": "foodkotess:boiled_beef"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_peanuts_in_shell": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:peanuts_in_shell"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:peanuts"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_peanuts_in_shell"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:peanuts"
+    ]
+  }
+}

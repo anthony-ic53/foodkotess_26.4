@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:milanesa",
+    "foodkotess:tomato_sauce_bottle",
+    "foodkotess:ham",
+    "foodkotess:grated_cheese"
+  ],
+  "result": {
+    "id": "foodkotess:milanesa_napolitana"
+  }
+}

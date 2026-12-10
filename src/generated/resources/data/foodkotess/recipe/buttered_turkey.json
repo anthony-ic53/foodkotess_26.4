@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:turkey",
+    "foodkotess:butter",
+    "foodkotess:parsley",
+    "foodkotess:rosemary",
+    "foodkotess:lime",
+    "foodkotess:onion"
+  ],
+  "result": {
+    "id": "foodkotess:buttered_turkey"
+  }
+}

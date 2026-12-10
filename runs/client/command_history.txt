@@ -1,0 +1,50 @@
+/tp @s 10448 100 488}
+/tp @s 10448 100 488
+/locate biome minecraft:beach
+/tp @s -454 72 -426
+/locate biome minecraft:beach
+/tp @s -38 63 -18
+/locate biome minecraft:beach
+/tp @s -226 86 -653
+/locate biome minecraft:beach
+/tp @s -9 76 -100
+/locate biome minecraft:warm_ocean
+/tp @s 1619 81 1669
+/locate biome minecraft:lukewarm_ocean
+/tp @s 1735 60 1748
+/tp ~ ~300 ~
+/effect give @e[type=foodkotess:albacore] minecraft:glowing infinite
+/tp ~ ~300 ~
+/effect give @e[type=foodkotess:albacore] minecraft:glowing infinite
+/effect give @e[type=foodkotess:shrimp] minecraft:glowing infinite
+/locate biome minecraft:beach
+/tp @s 70 79 -507
+/effect give @e[type=foodkotess:shrimp] minecraft:glowing infinite
+/summon minecraft:squid
+/enchant @a minecraft:looting 3
+/summon minecraft:squid
+/give @a minecraft:netherite_sword
+/summon minecraft:squid
+/give @a foodkotess:nora_pepper
+/give @a foodkotess:saffron
+/give @a saff
+/give @a foodkotess:saffron_crocus
+/locate biome minecraft:flower_forest
+/tp @s 157 139 -1810
+/time set 0
+/locate biome minecraft:warm_ocean
+/tp @s 994 86 -842
+/tp 10000 100 10000
+/locate biome minecraft:beach
+/tp @s 9904 100 9904
+/locate structure minecraft:village_plains
+/tp @s 9312 ~ 10912
+/locate biome minecraft:savanna
+/tp @s 9796 89 11398
+/tp @s 9796 89 -11398
+/locate biome minecraft:savanna
+/tp @s 7940 89 -13062
+/locate biome minecraft:savanna
+/locate biome minecraft:savanna_plateau
+/tp @s 7756 115 -13626
+/effect give @a minecraft:hunger 5 255

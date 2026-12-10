@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "foodkotess:block/sweet_potatoes_stage3"
+  }
+}

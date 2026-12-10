@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:beef",
+    "foodkotess:wheat_flour"
+  ],
+  "result": {
+    "id": "foodkotess:floured_beef"
+  }
+}

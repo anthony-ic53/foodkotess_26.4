@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:tomato",
+    "foodkotess:onion",
+    "foodkotess:parsley",
+    "foodkotess:nora_pepper",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "foodkotess:salmorreta_bottle"
+  }
+}

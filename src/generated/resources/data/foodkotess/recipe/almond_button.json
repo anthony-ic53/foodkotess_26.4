@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "almond",
+  "ingredients": [
+    "foodkotess:almond_planks"
+  ],
+  "result": {
+    "id": "foodkotess:almond_button"
+  }
+}

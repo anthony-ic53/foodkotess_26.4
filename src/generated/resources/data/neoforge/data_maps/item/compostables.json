@@ -1,0 +1,61 @@
+{
+  "values": {
+    "foodkotess:ancho_chili": {
+      "chance": 0.45
+    },
+    "foodkotess:baked_sweet_potato": {
+      "chance": 0.85
+    },
+    "foodkotess:chili_pepper": {
+      "chance": 0.45
+    },
+    "foodkotess:coriander": {
+      "chance": 0.43
+    },
+    "foodkotess:guajillo_chili": {
+      "chance": 0.45
+    },
+    "foodkotess:jalapeno": {
+      "chance": 0.45
+    },
+    "foodkotess:lime": {
+      "chance": 0.35
+    },
+    "foodkotess:lime_leaves": {
+      "chance": 0.3
+    },
+    "foodkotess:lime_sapling": {
+      "chance": 0.3
+    },
+    "foodkotess:mirasol_pepper": {
+      "chance": 0.45
+    },
+    "foodkotess:onion": {
+      "chance": 0.65
+    },
+    "foodkotess:onion_seeds": {
+      "chance": 0.3
+    },
+    "foodkotess:parsley": {
+      "chance": 0.35
+    },
+    "foodkotess:pineapple": {
+      "chance": 1.0
+    },
+    "foodkotess:pineapple_seeds": {
+      "chance": 0.45
+    },
+    "foodkotess:poblano_chili": {
+      "chance": 0.45
+    },
+    "foodkotess:sweet_potato": {
+      "chance": 0.65
+    },
+    "foodkotess:tomato": {
+      "chance": 0.65
+    },
+    "foodkotess:tomato_seeds": {
+      "chance": 0.3
+    }
+  }
+}

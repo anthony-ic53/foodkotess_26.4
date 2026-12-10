@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "almond",
+  "key": {
+    "#": "minecraft:stick",
+    "W": "foodkotess:almond_planks"
+  },
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "result": {
+    "id": "foodkotess:almond_fence_gate"
+  }
+}

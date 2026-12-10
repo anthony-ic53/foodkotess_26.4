@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "avocado",
+  "key": {
+    "#": "foodkotess:avocado_planks"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "foodkotess:avocado_pressure_plate"
+  }
+}

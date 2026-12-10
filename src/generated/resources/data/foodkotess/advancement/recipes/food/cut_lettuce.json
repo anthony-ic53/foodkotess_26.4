@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lettuce": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:lettuce"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:cut_lettuce"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_lettuce"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:cut_lettuce"
+    ]
+  }
+}

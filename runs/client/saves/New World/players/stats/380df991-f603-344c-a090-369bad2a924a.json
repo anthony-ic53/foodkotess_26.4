@@ -1,0 +1,47 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "foodkotess:raw_pasta": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:stick": 1,
+      "foodkotess:raw_pasta": 1
+    },
+    "minecraft:used": {
+      "minecraft:stonecutter": 2,
+      "minecraft:crafting_table": 1,
+      "foodkotess:cooking_pot": 17,
+      "foodkotess:cooked_trompo_al_pastor": 2,
+      "minecraft:furnace": 1,
+      "foodkotess:rotombo": 2,
+      "minecraft:campfire": 1
+    },
+    "minecraft:crafted": {
+      "foodkotess:flattened_wheat_dough": 3,
+      "foodkotess:wheat_flour": 320,
+      "foodkotess:wheat_dough": 5,
+      "minecraft:bread": 2,
+      "foodkotess:egg_dough": 80,
+      "minecraft:air": 0
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 3,
+      "minecraft:time_since_rest": 7295,
+      "minecraft:walk_one_cm": 8784,
+      "minecraft:leave_game": 4,
+      "minecraft:damage_dealt": 10,
+      "minecraft:play_time": 7295,
+      "minecraft:jump": 8,
+      "minecraft:time_since_death": 7295,
+      "minecraft:drop": 1,
+      "minecraft:interact_with_furnace": 4,
+      "minecraft:sprint_one_cm": 1685,
+      "minecraft:total_world_time": 17841,
+      "minecraft:fly_one_cm": 10568,
+      "minecraft:crouch_one_cm": 22,
+      "minecraft:sneak_time": 176,
+      "minecraft:interact_with_stonecutter": 2
+    }
+  },
+  "DataVersion": 4790
+}

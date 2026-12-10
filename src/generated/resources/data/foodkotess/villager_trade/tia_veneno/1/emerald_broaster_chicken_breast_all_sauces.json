@@ -1,0 +1,13 @@
+{
+  "gives": {
+    "count": 1,
+    "id": "foodkotess:tia_veneno_broaster_chicken_breast_piece_with_all_the_sauces"
+  },
+  "max_uses": 4,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 4,
+    "id": "minecraft:emerald"
+  },
+  "xp": 5
+}

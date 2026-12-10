@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "foodkotess:item/broaster_chicken_thigh_piece_with_mayo"
+  }
+}

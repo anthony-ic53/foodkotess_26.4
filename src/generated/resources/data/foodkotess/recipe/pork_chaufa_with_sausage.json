@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:rice",
+    "foodkotess:ginger",
+    "foodkotess:soja_sauce_bottle",
+    "foodkotess:scallion",
+    "foodkotess:fried_egg",
+    "minecraft:cooked_porkchop",
+    "foodkotess:cooked_sausage",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "foodkotess:pork_chaufa_with_sausage"
+  }
+}

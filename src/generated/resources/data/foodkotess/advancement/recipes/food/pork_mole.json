@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ancho_chili": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:ancho_chili"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:pork_mole"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ancho_chili"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:pork_mole"
+    ]
+  }
+}

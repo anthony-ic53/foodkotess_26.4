@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bowl",
+    "foodkotess:totopos",
+    "foodkotess:guajillo_chili_sauce",
+    "foodkotess:grated_cheese",
+    "foodkotess:avocado",
+    "foodkotess:fried_egg",
+    "foodkotess:onion"
+  ],
+  "result": {
+    "id": "foodkotess:red_chilaquiles"
+  }
+}

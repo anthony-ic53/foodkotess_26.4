@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/template_cake_with_candle",
+  "textures": {
+    "candle": "minecraft:block/white_candle_lit",
+    "bottom": "foodkotess:block/carrot_cake_bottom",
+    "side": "foodkotess:block/carrot_cake_side",
+    "top": "foodkotess:block/carrot_cake_top",
+    "particle": "foodkotess:block/carrot_cake_side"
+  }
+}

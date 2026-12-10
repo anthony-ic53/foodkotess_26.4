@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.35,
+  "group": "plantain",
+  "ingredient": "foodkotess:plantain",
+  "result": {
+    "id": "foodkotess:fried_plantain"
+  }
+}

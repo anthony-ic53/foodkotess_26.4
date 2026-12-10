@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_ham_cheese_pizza": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:raw_ham_cheese_pizza"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:ham_cheese_pizza_from_smoking_raw_ham_cheese_pizza"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_ham_cheese_pizza"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:ham_cheese_pizza_from_smoking_raw_ham_cheese_pizza"
+    ]
+  }
+}

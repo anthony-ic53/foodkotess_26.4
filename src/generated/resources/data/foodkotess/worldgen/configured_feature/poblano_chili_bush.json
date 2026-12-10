@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "foodkotess:poblano_chili_bush",
+        "Properties": {
+          "age": "3"
+        }
+      }
+    }
+  }
+}

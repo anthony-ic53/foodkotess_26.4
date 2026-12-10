@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "foodkotess:block/tomato_bush_stage3"
+  }
+}

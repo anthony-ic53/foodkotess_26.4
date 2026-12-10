@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "avocado",
+  "key": {
+    "#": "minecraft:stick",
+    "W": "foodkotess:avocado_planks"
+  },
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "result": {
+    "id": "foodkotess:avocado_fence_gate"
+  }
+}

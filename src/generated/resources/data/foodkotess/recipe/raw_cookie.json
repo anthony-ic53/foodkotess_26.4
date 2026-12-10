@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:egg_dough",
+    "minecraft:cocoa_beans"
+  ],
+  "result": {
+    "id": "foodkotess:raw_cookie"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "minecraft:lukewarm_ocean",
+    "minecraft:warm_ocean"
+  ],
+  "spawners": {
+    "type": "foodkotess:shrimp",
+    "maxCount": 6,
+    "minCount": 3,
+    "weight": 70
+  }
+}

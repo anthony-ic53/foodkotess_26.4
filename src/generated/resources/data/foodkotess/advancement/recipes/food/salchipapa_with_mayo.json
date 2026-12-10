@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_salchipapa": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:salchipapa"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:salchipapa_with_mayo"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_salchipapa"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:salchipapa_with_mayo"
+    ]
+  }
+}

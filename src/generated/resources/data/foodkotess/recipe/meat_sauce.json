@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:ground_beef",
+    "foodkotess:sausage",
+    "foodkotess:ham",
+    "foodkotess:tomato_sauce_bottle",
+    "foodkotess:onion"
+  ],
+  "result": {
+    "id": "foodkotess:meat_sauce"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "foodkotess:block/almond_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "foodkotess:block/almond_log"
+    },
+    "axis=z": {
+      "model": "foodkotess:block/almond_log_horizontal",
+      "x": 90
+    }
+  }
+}

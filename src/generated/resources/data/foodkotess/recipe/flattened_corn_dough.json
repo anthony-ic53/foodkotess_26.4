@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:corn_dough"
+  ],
+  "result": {
+    "id": "foodkotess:flattened_corn_dough"
+  }
+}

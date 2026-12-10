@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:rice_seeds",
+    "foodkotess:rice_seeds",
+    "foodkotess:rice_seeds",
+    "foodkotess:rice_seeds",
+    "foodkotess:rice_seeds",
+    "foodkotess:rice_seeds",
+    "foodkotess:rice_seeds",
+    "foodkotess:rice_seeds",
+    "foodkotess:rice_seeds"
+  ],
+  "result": {
+    "id": "foodkotess:raw_rice"
+  }
+}

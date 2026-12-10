@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_rice_and_sugar_in_milk_bowl": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:rice_and_sugar_in_milk_bowl"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:rice_pudding_from_smoking_rice_and_sugar_in_milk_bowl"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_rice_and_sugar_in_milk_bowl"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:rice_pudding_from_smoking_rice_and_sugar_in_milk_bowl"
+    ]
+  }
+}

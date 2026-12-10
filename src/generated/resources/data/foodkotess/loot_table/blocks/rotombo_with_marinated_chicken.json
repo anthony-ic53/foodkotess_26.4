@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "foodkotess:rotombo"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "foodkotess:marinated_chicken"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "foodkotess:blocks/rotombo_with_marinated_chicken"
+}

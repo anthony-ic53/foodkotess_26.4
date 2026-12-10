@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:mazamorra_morada"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "purple_corn_water_bucket": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:purple_corn_water_bucket"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "purple_corn_water_bucket"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:mazamorra_morada"
+    ]
+  }
+}

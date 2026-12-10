@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:arepa",
+    "foodkotess:shredded_beef",
+    "foodkotess:tomato",
+    "foodkotess:onion",
+    "foodkotess:green_bell_pepper"
+  ],
+  "result": {
+    "id": "foodkotess:beef_arepa"
+  }
+}

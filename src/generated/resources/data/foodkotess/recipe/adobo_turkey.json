@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:turkey",
+    "foodkotess:ground_panca_chili",
+    "foodkotess:soja_sauce_bottle",
+    "foodkotess:blonde_beer_bottle",
+    "foodkotess:yellow_chili_paste"
+  ],
+  "result": {
+    "id": "foodkotess:adobo_turkey"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "minecraft:cauldron",
+    "I": "minecraft:iron_bars",
+    "O": "foodkotess:oil_bucket",
+    "R": "minecraft:red_wool"
+  },
+  "pattern": [
+    "RRR",
+    "IOI",
+    " C "
+  ],
+  "result": {
+    "id": "foodkotess:tia_veneno_cart"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:yellow_chili_paste",
+    "foodkotess:shredded_chicken",
+    "minecraft:baked_potato",
+    "foodkotess:rice",
+    "minecraft:bread",
+    "minecraft:bread",
+    "foodkotess:boiled_egg",
+    "foodkotess:boiled_milk_bucket",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "foodkotess:aji_de_pollo"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:mustard_seeds",
+    "foodkotess:lime",
+    "minecraft:honey_bottle",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "foodkotess:mustard_bottle"
+  }
+}

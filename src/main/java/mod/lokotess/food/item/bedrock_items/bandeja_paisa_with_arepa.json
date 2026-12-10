@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:item": {
+    "description": {
+      "identifier": "foodkotess:bandeja_paisa_with_arepa",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:food": {
+        "nutrition": 20,
+        "saturation_modifier": 4.0,
+        "can_always_eat": false,
+        "using_converts_to": "minecraft:bowl"
+      },
+      "minecraft:use_modifiers": {
+        "use_duration": 1.6,
+        "movement_modifier": 0.35
+      },
+      "minecraft:use_animation": "eat",
+      "minecraft:max_stack_size": 1,
+      "minecraft:icon": "foodkotess:bandeja_paisa_with_arepa"
+    }
+  }
+}

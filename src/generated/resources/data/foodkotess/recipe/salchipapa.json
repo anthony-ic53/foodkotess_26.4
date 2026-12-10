@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:cooked_sausage",
+    "foodkotess:fries",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "foodkotess:salchipapa"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.35,
+  "group": "capricciosa_pizza",
+  "ingredient": "foodkotess:raw_capricciosa_pizza",
+  "result": {
+    "id": "foodkotess:capricciosa_pizza"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_boiled_porkchop": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:boiled_porkchop"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:chicharron_from_cooking_pot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_boiled_porkchop"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:chicharron_from_cooking_pot"
+    ]
+  }
+}

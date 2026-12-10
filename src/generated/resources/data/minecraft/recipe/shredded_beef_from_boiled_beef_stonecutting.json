@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "foodkotess:boiled_beef",
+  "result": {
+    "count": 4,
+    "id": "foodkotess:shredded_beef"
+  }
+}

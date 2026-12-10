@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "pieces=1": { "model": "foodkotess:block/lasagna_1piece" },
+    "pieces=2": { "model": "foodkotess:block/lasagna_2pieces" },
+    "pieces=3": { "model": "foodkotess:block/lasagna_3pieces" },
+    "pieces=4": { "model": "foodkotess:block/lasagna_full" }
+  }
+}

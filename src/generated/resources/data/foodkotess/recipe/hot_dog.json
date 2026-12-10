@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bread",
+    "foodkotess:cooked_sausage"
+  ],
+  "result": {
+    "id": "foodkotess:hot_dog"
+  }
+}

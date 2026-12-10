@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "experience": 0.35,
+  "group": "turkey",
+  "ingredient": "foodkotess:turkey",
+  "result": {
+    "id": "foodkotess:cooked_turkey"
+  }
+}

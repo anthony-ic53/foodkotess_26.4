@@ -1,0 +1,141 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-06-08 22:13:50 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-06-08 22:13:51 -0500"
+    },
+    "done": false
+  },
+  "minecraft:recipes/brewing/cauldron": {
+    "criteria": {
+      "has_water_bucket": "2026-06-08 22:14:01 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_campfire_cooking": {
+    "criteria": {
+      "has_chicken": "2026-06-08 22:14:04 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken": {
+    "criteria": {
+      "has_chicken": "2026-06-08 22:14:04 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/marinated_chicken": {
+    "criteria": {
+      "has_chicken": "2026-06-08 22:14:04 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/chicken_pieces": {
+    "criteria": {
+      "has_chicken": "2026-06-08 22:14:04 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_smoking": {
+    "criteria": {
+      "has_chicken": "2026-06-08 22:14:04 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/boiled_chicken_from_cooking_pot": {
+    "criteria": {
+      "has_chicken": "2026-06-08 22:14:04 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coal_block": {
+    "criteria": {
+      "has_coal": "2026-06-08 22:14:06 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_coal": "2026-06-08 22:14:06 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/tia_veneno_cart": {
+    "criteria": {
+      "has_oil_bucket": "2026-06-10 22:09:46 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/fries_from_cooking_pot": {
+    "criteria": {
+      "has_cut_potatoes": "2026-06-10 22:09:53 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/shredded_chicken_from_boiled_chicken_stonecutting": {
+    "criteria": {
+      "has_boiled_chicken": "2026-06-10 22:53:29 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/smoker": {
+    "criteria": {
+      "has_furnace": "2026-06-10 22:53:32 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-06-10 23:18:26 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/broaster_chicken_breast_piece": {
+    "criteria": {
+      "has_fried_chicken_breast_piece": "2026-06-10 23:18:58 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/broaster_chicken_thigh_piece": {
+    "criteria": {
+      "has_fried_chicken_thigh_piece": "2026-06-10 23:18:58 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/broaster_chicken_leg_piece": {
+    "criteria": {
+      "has_fried_chicken_leg_piece": "2026-06-10 23:18:58 -0500"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-06-10 23:20:54 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/grated_cheese_from_cheese_stonecutting": {
+    "criteria": {
+      "has_cheese": "2026-06-10 23:28:04 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/raw_pasta_from_egg_dough_stonecutting": {
+    "criteria": {
+      "has_egg_dough": "2026-06-10 23:28:24 -0500"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-06-10 23:26:48 -0500"
+    },
+    "done": true
+  },
+  "DataVersion": 4790
+}

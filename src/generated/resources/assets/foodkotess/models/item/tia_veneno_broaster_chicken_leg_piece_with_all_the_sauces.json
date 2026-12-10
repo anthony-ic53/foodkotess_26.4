@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "foodkotess:item/tia_veneno_broaster_chicken_leg_piece_with_all_the_sauces"
+  }
+}

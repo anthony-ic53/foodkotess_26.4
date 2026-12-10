@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:chaufa",
+    "#minecraft:fried_chicken_pieces",
+    "foodkotess:fries"
+  ],
+  "result": {
+    "id": "foodkotess:broaster_mostrito"
+  }
+}

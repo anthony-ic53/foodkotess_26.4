@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_chaufa": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:chaufa"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:rotisserie_mostrito"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_chaufa"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:rotisserie_mostrito"
+    ]
+  }
+}

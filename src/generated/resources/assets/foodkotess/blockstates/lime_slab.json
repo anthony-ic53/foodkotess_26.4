@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "foodkotess:block/lime_slab"
+    },
+    "type=double": {
+      "model": "foodkotess:block/lime_planks"
+    },
+    "type=top": {
+      "model": "foodkotess:block/lime_slab_top"
+    }
+  }
+}

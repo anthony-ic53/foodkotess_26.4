@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:pumpkin",
+    "minecraft:sugar",
+    "foodkotess:egg_dough"
+  ],
+  "result": {
+    "id": "foodkotess:raw_pumpkin_pie"
+  }
+}

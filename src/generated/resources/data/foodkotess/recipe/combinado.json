@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:mazamorra_morada",
+    "foodkotess:rice_pudding",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "foodkotess:combinado"
+  }
+}

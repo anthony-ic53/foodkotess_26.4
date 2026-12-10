@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:taco_al_pastor",
+    "foodkotess:coriander",
+    "foodkotess:onion",
+    "foodkotess:lime_extract",
+    "foodkotess:chili_sauce_bottle"
+  ],
+  "result": {
+    "id": "foodkotess:taco_al_pastor_with_sauce"
+  }
+}

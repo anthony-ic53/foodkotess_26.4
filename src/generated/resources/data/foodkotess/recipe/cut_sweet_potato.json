@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:sweet_potato"
+  ],
+  "result": {
+    "id": "foodkotess:cut_sweet_potato"
+  }
+}

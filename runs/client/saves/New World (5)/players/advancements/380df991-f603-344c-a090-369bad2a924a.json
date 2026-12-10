@@ -1,0 +1,1135 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-06-11 00:59:39 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:flower_forest": "2026-06-11 01:19:40 -0500",
+      "minecraft:beach": "2026-07-06 18:10:07 -0500",
+      "minecraft:forest": "2026-06-11 01:00:15 -0500",
+      "minecraft:sparse_jungle": "2026-06-11 02:34:22 -0500",
+      "minecraft:river": "2026-06-11 01:19:33 -0500",
+      "minecraft:lukewarm_ocean": "2026-07-06 17:42:48 -0500",
+      "minecraft:dripstone_caves": "2026-06-11 01:20:54 -0500",
+      "minecraft:old_growth_birch_forest": "2026-07-06 18:31:45 -0500",
+      "minecraft:desert": "2026-07-06 17:45:43 -0500",
+      "minecraft:jungle": "2026-06-11 02:34:04 -0500",
+      "minecraft:sunflower_plains": "2026-06-11 01:20:38 -0500",
+      "minecraft:meadow": "2026-06-11 01:19:49 -0500",
+      "minecraft:savanna": "2026-06-11 00:59:40 -0500",
+      "minecraft:plains": "2026-06-11 00:59:50 -0500",
+      "minecraft:warm_ocean": "2026-07-06 17:37:51 -0500"
+    },
+    "done": false
+  },
+  "minecraft:recipes/misc/leaf_litter": {
+    "criteria": {
+      "has_leaves": "2026-06-11 01:00:16 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/bandeja_paisa": {
+    "criteria": {
+      "has_avocado": "2026-06-11 01:14:28 -0500"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-06-11 01:14:48 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/white_dye": {
+    "criteria": {
+      "has_bone_meal": "2026-06-11 01:17:41 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bone_block": {
+    "criteria": {
+      "has_bone_meal": "2026-06-11 01:17:41 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/mustard_seeds": {
+    "criteria": {
+      "has_mustard_plant": "2026-06-11 01:19:49 -0500"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-06-11 01:20:23 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/mustard_bottle": {
+    "criteria": {
+      "has_mustard_seeds": "2026-06-11 01:20:25 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/tomato_sauce_bottle": {
+    "criteria": {
+      "has_tomato": "2026-06-11 01:20:39 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/ketchup_bottle": {
+    "criteria": {
+      "has_tomato": "2026-06-11 01:20:39 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/tomato_seeds": {
+    "criteria": {
+      "has_tomato": "2026-06-11 01:20:39 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato_from_campfire_cooking": {
+    "criteria": {
+      "has_potato": "2026-06-11 01:21:06 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato": {
+    "criteria": {
+      "has_potato": "2026-06-11 01:21:06 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato_from_smoking": {
+    "criteria": {
+      "has_potato": "2026-06-11 01:21:06 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cut_potatoes": {
+    "criteria": {
+      "has_potato": "2026-06-11 01:21:06 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/carrot_on_a_stick": {
+    "criteria": {
+      "has_carrot": "2026-06-11 01:21:08 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cut_sweet_potato": {
+    "criteria": {
+      "has_sweet_potato": "2026-06-11 01:21:21 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/baked_sweet_potato_from_smoking_sweet_potato": {
+    "criteria": {
+      "has_sweet_potato": "2026-06-11 01:21:21 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/baked_sweet_potato_from_smelting_sweet_potato": {
+    "criteria": {
+      "has_sweet_potato": "2026-06-11 01:21:21 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-06-11 01:21:26 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-06-11 01:21:26 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-06-11 01:21:26 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-06-11 01:21:26 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-06-11 01:21:26 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-06-11 01:21:26 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-06-11 01:21:26 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/pale_oak_boat": {
+    "criteria": {
+      "in_water": "2026-06-11 01:21:26 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-06-11 01:21:26 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-06-11 01:21:26 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/bread": {
+    "criteria": {
+      "has_wheat": "2026-06-11 01:22:19 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/hay_block": {
+    "criteria": {
+      "has_wheat": "2026-06-11 01:22:19 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/wheat_flour": {
+    "criteria": {
+      "has_wheat": "2026-06-11 01:22:19 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/wheat_dough": {
+    "criteria": {
+      "has_wheat_flour": "2026-06-11 01:22:22 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/egg_dough": {
+    "criteria": {
+      "has_wheat_flour": "2026-06-11 01:22:22 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2026-06-11 01:22:45 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_campfire_cooking": {
+    "criteria": {
+      "has_chicken": "2026-06-11 01:22:46 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken": {
+    "criteria": {
+      "has_chicken": "2026-06-11 01:22:46 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-06-11 01:22:46 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/marinated_chicken": {
+    "criteria": {
+      "has_chicken": "2026-06-11 01:22:46 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/chicken_pieces": {
+    "criteria": {
+      "has_chicken": "2026-06-11 01:22:46 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_smoking": {
+    "criteria": {
+      "has_chicken": "2026-06-11 01:22:46 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/boiled_chicken_from_cooking_pot": {
+    "criteria": {
+      "has_chicken": "2026-06-11 01:22:46 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cake": {
+    "criteria": {
+      "has_egg": "2026-06-11 01:22:51 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/boiled_egg_from_cooking_pot": {
+    "criteria": {
+      "has_egg": "2026-06-11 01:22:51 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/fried_egg_from_cooking_pot": {
+    "criteria": {
+      "has_egg": "2026-06-11 01:22:51 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/raw_pasta_from_egg_dough_stonecutting": {
+    "criteria": {
+      "has_egg_dough": "2026-06-11 01:22:55 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/smoker": {
+    "criteria": {
+      "has_furnace": "2026-06-11 01:23:37 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coal_block": {
+    "criteria": {
+      "has_coal": "2026-06-11 01:23:40 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_coal": "2026-06-11 01:23:40 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/cauldron": {
+    "criteria": {
+      "has_water_bucket": "2026-06-11 01:24:00 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/bread_from_smelting_wheat_dough": {
+    "criteria": {
+      "has_wheat_dough": "2026-06-11 01:24:06 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/bread_from_smoking_wheat_dough": {
+    "criteria": {
+      "has_wheat_dough": "2026-06-11 01:24:06 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flattened_wheat_dough_from_wheat_dough_stonecutting": {
+    "criteria": {
+      "has_wheat_dough": "2026-06-11 01:24:06 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/misc/breadcrumbs": {
+    "criteria": {
+      "has_bread": "2026-06-11 01:24:19 -0500"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/balanced_diet": {
+    "criteria": {
+      "bread": "2026-06-11 01:24:21 -0500"
+    },
+    "done": false
+  },
+  "foodkotess:recipes/food/pasta_from_cooking_pot": {
+    "criteria": {
+      "has_raw_pasta\u0027": "2026-06-11 01:24:45 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bricks": {
+    "criteria": {
+      "has_brick": "2026-06-11 01:24:54 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/decorated_pot_simple": {
+    "criteria": {
+      "has_brick": "2026-06-11 01:24:54 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/flower_pot": {
+    "criteria": {
+      "has_brick": "2026-06-11 01:24:54 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cooking_pot": {
+    "criteria": {
+      "has_campfire": "2026-06-11 01:25:00 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/rotombo": {
+    "criteria": {
+      "has_campfire": "2026-06-11 01:25:00 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/spaghetti": {
+    "criteria": {
+      "has_pasta": "2026-06-11 01:25:28 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/mushroom_stew": {
+    "criteria": {
+      "has_bowl": "2026-06-11 01:25:35 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/leather_helmet": {
+    "criteria": {
+      "has_leather": "2026-06-11 01:26:10 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/leather_leggings": {
+    "criteria": {
+      "has_leather": "2026-06-11 01:26:10 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/ground_beef": {
+    "criteria": {
+      "has_beef": "2026-06-11 01:26:10 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/leather_chestplate": {
+    "criteria": {
+      "has_leather": "2026-06-11 01:26:10 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/floured_beef": {
+    "criteria": {
+      "has_beef": "2026-06-11 01:26:10 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/leather_horse_armor": {
+    "criteria": {
+      "has_leather": "2026-06-11 01:26:10 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/saddle": {
+    "criteria": {
+      "has_leather": "2026-06-11 01:26:10 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_beef_from_smoking": {
+    "criteria": {
+      "has_beef": "2026-06-11 01:26:10 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/item_frame": {
+    "criteria": {
+      "has_leather": "2026-06-11 01:26:10 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/leather_boots": {
+    "criteria": {
+      "has_leather": "2026-06-11 01:26:10 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_beef": {
+    "criteria": {
+      "has_beef": "2026-06-11 01:26:10 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_beef_from_campfire_cooking": {
+    "criteria": {
+      "has_beef": "2026-06-11 01:26:10 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cooked_ground_beef_from_smoking_ground_beef": {
+    "criteria": {
+      "has_ground_beef": "2026-06-11 01:26:39 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cooked_ground_beef_from_smelting_ground_beef": {
+    "criteria": {
+      "has_ground_beef": "2026-06-11 01:26:39 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/raw_meatball": {
+    "criteria": {
+      "has_ground_beef": "2026-06-11 01:26:39 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/boiled_milk_bucket_from_smelting_milk_bucket": {
+    "criteria": {
+      "has_milk_bucket": "2026-06-11 01:26:57 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cheese": {
+    "criteria": {
+      "has_milk_bucket": "2026-06-11 01:26:57 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/boiled_milk_bucket_from_smoking_milk_bucket": {
+    "criteria": {
+      "has_milk_bucket": "2026-06-11 01:26:57 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/grated_cheese_from_cheese_stonecutting": {
+    "criteria": {
+      "has_cheese": "2026-06-11 01:27:32 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/yellow_dye_from_wildflowers": {
+    "criteria": {
+      "has_wildflowers": "2026-06-11 01:28:54 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_all_mobs": {
+    "criteria": {
+      "minecraft:skeleton": "2026-06-12 20:38:29 -0500",
+      "minecraft:spider": "2026-06-11 01:30:22 -0500",
+      "minecraft:creeper": "2026-06-11 01:30:15 -0500"
+    },
+    "done": false
+  },
+  "minecraft:adventure/kill_a_mob": {
+    "criteria": {
+      "minecraft:creeper": "2026-06-11 01:30:15 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/fermented_spider_eye": {
+    "criteria": {
+      "has_spider_eye": "2026-06-11 01:30:23 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/meatball_from_smoking_raw_meatball": {
+    "criteria": {
+      "has_raw_meatball": "2026-06-11 01:31:21 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/meatball_from_smelting_raw_meatball": {
+    "criteria": {
+      "has_raw_meatball": "2026-06-11 01:31:21 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/firework_rocket_simple": {
+    "criteria": {
+      "has_gunpowder": "2026-06-11 01:55:31 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/tnt": {
+    "criteria": {
+      "has_gunpowder": "2026-06-11 01:55:31 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/tia_veneno_cart": {
+    "criteria": {
+      "has_oil_bucket": "2026-06-11 01:55:52 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/fries_from_cooking_pot": {
+    "criteria": {
+      "has_cut_potatoes": "2026-06-11 01:55:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/glow_item_frame": {
+    "criteria": {
+      "has_item_frame": "2026-06-11 02:33:16 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/fried_plantain_from_smelting_plantain": {
+    "criteria": {
+      "has_plantain": "2026-06-11 02:34:35 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/fried_plantain_from_smoking_plantain": {
+    "criteria": {
+      "has_plantain": "2026-06-11 02:34:35 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/charcoal": {
+    "criteria": {
+      "has_log": "2026-06-11 02:34:50 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/redstone/lime_button": {
+    "criteria": {
+      "has_lime_planks": "2026-06-11 02:39:07 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/building_blocks/lime_slab": {
+    "criteria": {
+      "has_lime_planks": "2026-06-11 02:39:07 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/stick": {
+    "criteria": {
+      "has_planks": "2026-06-11 02:39:07 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/redstone/lime_fence_gate": {
+    "criteria": {
+      "has_lime_planks": "2026-06-11 02:39:07 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/building_blocks/lime_stairs": {
+    "criteria": {
+      "has_lime_planks": "2026-06-11 02:39:07 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/redstone/lime_pressure_plate": {
+    "criteria": {
+      "has_lime_planks": "2026-06-11 02:39:07 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/barrel": {
+    "criteria": {
+      "has_planks": "2026-06-11 02:39:07 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/decorations/lime_fence": {
+    "criteria": {
+      "has_lime_planks": "2026-06-11 02:39:07 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/building_blocks/plantain_planks": {
+    "criteria": {
+      "has_plantain_log": "2026-06-11 09:12:02 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/building_blocks/lime_planks": {
+    "criteria": {
+      "has_lime_log": "2026-06-11 09:12:02 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/arrow": {
+    "criteria": {
+      "has_feather": "2026-06-12 20:24:27 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/adobo_turkey": {
+    "criteria": {
+      "has_turkey": "2026-06-12 20:24:27 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cooked_turkey_from_smelting_turkey": {
+    "criteria": {
+      "has_turkey": "2026-06-12 20:24:27 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/buttered_turkey": {
+    "criteria": {
+      "has_turkey": "2026-06-12 20:24:27 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cooked_turkey_from_smoking_turkey": {
+    "criteria": {
+      "has_turkey": "2026-06-12 20:24:27 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/raw_lasagna_noodles_from_egg_dough_stonecutting": {
+    "criteria": {
+      "has_egg_dough": "2026-06-12 20:25:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_mutton_from_smoking": {
+    "criteria": {
+      "has_mutton": "2026-06-12 20:25:12 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_mutton": {
+    "criteria": {
+      "has_mutton": "2026-06-12 20:25:12 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_mutton_from_campfire_cooking": {
+    "criteria": {
+      "has_mutton": "2026-06-12 20:25:12 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/lasagna_noodles_from_cooking_pot": {
+    "criteria": {
+      "has_raw_lasagna_noodles": "2026-06-12 20:25:15 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/bechamel_sauce_bottle": {
+    "criteria": {
+      "has_boiled_milk_bottle": "2026-06-12 20:25:21 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/meat_sauce": {
+    "criteria": {
+      "has_ground_beef": "2026-06-12 20:26:12 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/hot_dog": {
+    "criteria": {
+      "has_cooked_sausage": "2026-06-12 20:26:17 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/salchipapa": {
+    "criteria": {
+      "has_cooked_sausage": "2026-06-12 20:26:17 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cooked_sausage_from_smelting_sausage": {
+    "criteria": {
+      "has_sausage": "2026-06-12 20:27:18 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cooked_sausage_from_smoking_sausage": {
+    "criteria": {
+      "has_sausage": "2026-06-12 20:27:18 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/raw_lasagna": {
+    "criteria": {
+      "has_lasagna_noodles": "2026-06-12 20:27:26 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/lasagna_from_smelting_raw_lasagna": {
+    "criteria": {
+      "has_raw_lasagna": "2026-06-12 20:32:21 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/lasagna_from_smoking_raw_lasagna": {
+    "criteria": {
+      "has_raw_lasagna": "2026-06-12 20:32:21 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/taco_al_pastor_with_sauce": {
+    "criteria": {
+      "has_taco_al_pastor": "2026-06-12 20:32:38 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/ladder": {
+    "criteria": {
+      "has_stick": "2026-06-12 20:32:39 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_axe": {
+    "criteria": {
+      "has_stick": "2026-06-12 20:32:39 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/wooden_spear": {
+    "criteria": {
+      "has_stick": "2026-06-12 20:32:39 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_hoe": {
+    "criteria": {
+      "has_stick": "2026-06-12 20:32:39 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_pickaxe": {
+    "criteria": {
+      "has_stick": "2026-06-12 20:32:39 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_shovel": {
+    "criteria": {
+      "has_stick": "2026-06-12 20:32:39 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/wooden_sword": {
+    "criteria": {
+      "has_stick": "2026-06-12 20:32:39 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bone_meal": {
+    "criteria": {
+      "has_bone": "2026-06-12 20:32:58 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/bow": {
+    "criteria": {
+      "has_string": "2026-06-22 21:31:57 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/fishing_rod": {
+    "criteria": {
+      "has_string": "2026-06-22 21:31:58 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/tripwire_hook": {
+    "criteria": {
+      "has_string": "2026-06-22 21:31:58 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/candle": {
+    "criteria": {
+      "has_string": "2026-06-22 21:31:58 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/lead": {
+    "criteria": {
+      "has_string": "2026-06-22 21:31:58 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/white_wool_from_string": {
+    "criteria": {
+      "has_string": "2026-06-22 21:31:58 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/crossbow": {
+    "criteria": {
+      "has_string": "2026-06-22 21:31:58 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/loom": {
+    "criteria": {
+      "has_string": "2026-06-22 21:31:58 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/bundle": {
+    "criteria": {
+      "has_string": "2026-06-22 21:31:58 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/guajillo_chili_from_smoking_mirasol_pepper": {
+    "criteria": {
+      "has_mirasol_pepper": "2026-06-23 13:18:18 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/guajillo_chili_from_smelting_mirasol_pepper": {
+    "criteria": {
+      "has_mirasol_pepper": "2026-06-23 13:18:18 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_campfire_cooking": {
+    "criteria": {
+      "has_porkchop": "2026-06-23 13:20:47 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop": {
+    "criteria": {
+      "has_porkchop": "2026-06-23 13:20:47 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_smoking": {
+    "criteria": {
+      "has_porkchop": "2026-06-23 13:20:47 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/boiled_porkchop_from_cooking_pot": {
+    "criteria": {
+      "has_porkchop": "2026-06-23 13:20:47 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/sausage_from_porkchop_stonecutting": {
+    "criteria": {
+      "has_porkchop": "2026-06-23 13:35:32 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/diced_pork_from_porkchop_stonecutting": {
+    "criteria": {
+      "has_porkchop": "2026-06-23 13:35:32 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/ham_from_porkchop_stonecutting": {
+    "criteria": {
+      "has_porkchop": "2026-06-23 13:35:32 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/chorizo_from_porkchop_stonecutting": {
+    "criteria": {
+      "has_porkchop": "2026-06-23 13:35:32 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/raw_cake": {
+    "criteria": {
+      "has_wheat_flour": "2026-06-23 14:00:10 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pumpkin_seeds": {
+    "criteria": {
+      "has_pumpkin": "2026-06-23 14:00:23 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/pumpkin_pie": {
+    "criteria": {
+      "has_pumpkin": "2026-06-23 14:00:23 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/raw_pumpkin_pie": {
+    "criteria": {
+      "has_pumpkin": "2026-06-23 14:00:23 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/pumpkin_pie_from_smelting_raw_pumpkin_pie": {
+    "criteria": {
+      "has_raw_pumpkin_pie": "2026-06-23 14:00:38 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/pumpkin_pie_from_smoking_raw_pumpkin_pie": {
+    "criteria": {
+      "has_raw_pumpkin_pie": "2026-06-23 14:00:38 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/brown_dye": {
+    "criteria": {
+      "has_cocoa_beans": "2026-06-23 14:01:35 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/raw_cookie": {
+    "criteria": {
+      "has_cocoa_beans": "2026-06-23 14:01:35 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cookie": {
+    "criteria": {
+      "has_cocoa": "2026-06-23 14:01:35 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cookie_from_smoking_raw_cookie": {
+    "criteria": {
+      "has_raw_cookie": "2026-06-23 14:01:38 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cookie_from_smelting_raw_cookie": {
+    "criteria": {
+      "has_raw_cookie": "2026-06-23 14:01:38 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cake_from_smelting_raw_cake": {
+    "criteria": {
+      "has_raw_cake": "2026-06-23 14:02:26 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cake_from_smoking_raw_cake": {
+    "criteria": {
+      "has_raw_cake": "2026-06-23 14:02:26 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_gray_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brown_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_blue_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/glass": {
+    "criteria": {
+      "has_smelts_to_glass": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/green_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blue_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/white_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lime_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/orange_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/magenta_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/yellow_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/gray_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/black_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purple_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cyan_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-07-06 17:38:16 -0500"
+    },
+    "done": true
+  },
+  "DataVersion": 4790
+}

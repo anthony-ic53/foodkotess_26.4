@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "foodkotess:bechamel_sauce_bottle",
+    "G": "foodkotess:grated_cheese",
+    "M": "foodkotess:meat_sauce",
+    "N": "foodkotess:lasagna_noodles"
+  },
+  "pattern": [
+    "NGN",
+    "NBN",
+    "NMN"
+  ],
+  "result": {
+    "id": "foodkotess:raw_lasagna"
+  }
+}

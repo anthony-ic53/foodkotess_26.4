@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:tomato"
+  ],
+  "result": {
+    "id": "foodkotess:tomato_seeds"
+  }
+}

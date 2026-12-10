@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:toasted_peanuts",
+    "foodkotess:toasted_peanuts",
+    "foodkotess:toasted_peanuts",
+    "foodkotess:toasted_peanuts",
+    "foodkotess:toasted_peanuts",
+    "foodkotess:toasted_peanuts",
+    "foodkotess:toasted_peanuts",
+    "foodkotess:toasted_peanuts",
+    "foodkotess:toasted_peanuts"
+  ],
+  "result": {
+    "id": "foodkotess:ground_peanuts"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "foodkotess:corn_tortilla",
+  "result": {
+    "id": "foodkotess:tortilla_triangles"
+  }
+}

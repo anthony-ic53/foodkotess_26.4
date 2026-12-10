@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "foodkotess:butter",
+    "C": "minecraft:carrot",
+    "E": "#minecraft:eggs",
+    "F": "foodkotess:wheat_flour",
+    "S": "minecraft:sugar"
+  },
+  "pattern": [
+    "SBS",
+    "CEC",
+    "FFF"
+  ],
+  "result": {
+    "id": "foodkotess:raw_carrot_cake"
+  }
+}

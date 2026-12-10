@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "experience": 0.35,
+  "group": "ham_cheese_pizza",
+  "ingredient": "foodkotess:raw_ham_cheese_pizza",
+  "result": {
+    "id": "foodkotess:ham_cheese_pizza"
+  }
+}

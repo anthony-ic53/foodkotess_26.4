@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_mazamorra": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:mazamorra_morada"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_rice_pudding": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:rice_pudding"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:combinado"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_mazamorra",
+      "has_rice_pudding"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:combinado"
+    ]
+  }
+}

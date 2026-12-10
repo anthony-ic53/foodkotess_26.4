@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_corn_tortilla": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:corn_tortilla"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:tortilla_triangles_from_corn_tortilla_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_corn_tortilla"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:tortilla_triangles_from_corn_tortilla_stonecutting"
+    ]
+  }
+}

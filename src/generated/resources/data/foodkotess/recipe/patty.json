@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:ground_beef"
+  ],
+  "result": {
+    "id": "foodkotess:patty"
+  }
+}

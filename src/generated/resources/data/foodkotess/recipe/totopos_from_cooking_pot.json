@@ -1,0 +1,9 @@
+{
+  "type": "foodkotess:frying_pot",
+  "category": "food",
+  "experience": 0.35,
+  "ingredient": "foodkotess:tortilla_triangles",
+  "result": {
+    "id": "foodkotess:totopos"
+  }
+}

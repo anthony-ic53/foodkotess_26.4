@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.35,
+  "group": "raw_green_tamal",
+  "ingredient": "foodkotess:raw_green_tamal",
+  "result": {
+    "id": "foodkotess:green_tamal"
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-06-08 01:09:07 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:desert": "2026-06-08 01:09:08 -0500"
+    },
+    "done": false
+  },
+  "minecraft:recipes/food/cooked_chicken_from_campfire_cooking": {
+    "criteria": {
+      "has_chicken": "2026-06-08 01:09:12 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken": {
+    "criteria": {
+      "has_chicken": "2026-06-08 01:09:12 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/marinated_chicken": {
+    "criteria": {
+      "has_chicken": "2026-06-08 01:09:12 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/chicken_pieces": {
+    "criteria": {
+      "has_chicken": "2026-06-08 01:09:12 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_smoking": {
+    "criteria": {
+      "has_chicken": "2026-06-08 01:09:12 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/boiled_chicken_from_cooking_pot": {
+    "criteria": {
+      "has_chicken": "2026-06-08 01:09:12 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/smoker": {
+    "criteria": {
+      "has_furnace": "2026-06-08 01:09:15 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coal_block": {
+    "criteria": {
+      "has_coal": "2026-06-08 01:09:18 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_coal": "2026-06-08 01:09:18 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-06-08 01:10:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/cauldron": {
+    "criteria": {
+      "has_water_bucket": "2026-06-08 01:10:16 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/grated_cheese_from_cheese_stonecutting": {
+    "criteria": {
+      "has_cheese": "2026-06-08 01:10:23 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/oak_sign": {
+    "criteria": {
+      "has_planks": "2026-06-08 01:10:36 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-06-08 01:10:36 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/stick": {
+    "criteria": {
+      "has_planks": "2026-06-08 01:10:36 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_stairs": {
+    "criteria": {
+      "has_planks": "2026-06-08 01:10:36 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/oak_fence": {
+    "criteria": {
+      "has_planks": "2026-06-08 01:10:36 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_button": {
+    "criteria": {
+      "has_planks": "2026-06-08 01:10:36 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/oak_slab": {
+    "criteria": {
+      "has_planks": "2026-06-08 01:10:36 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-06-08 01:10:36 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-06-08 01:10:36 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/oak_door": {
+    "criteria": {
+      "has_planks": "2026-06-08 01:10:36 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/barrel": {
+    "criteria": {
+      "has_planks": "2026-06-08 01:10:36 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/shredded_chicken_from_boiled_chicken_stonecutting": {
+    "criteria": {
+      "has_boiled_chicken": "2026-06-08 01:10:40 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/raw_pasta_from_egg_dough_stonecutting": {
+    "criteria": {
+      "has_egg_dough": "2026-06-08 01:11:00 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/purple_corn_water_bucket_from_smelting_purple_corn_and_pineapple_in_a_water_bucket": {
+    "criteria": {
+      "has_purple_corn_and_pineapple_in_a_water_bucket": "2026-06-08 01:12:06 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/purple_corn_water_bucket_from_smoking_purple_corn_and_pineapple_in_a_water_bucket": {
+    "criteria": {
+      "has_purple_corn_and_pineapple_in_a_water_bucket": "2026-06-08 01:12:06 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/pozole_with_lettuce": {
+    "criteria": {
+      "has_boiled_pork_and_corn": "2026-06-08 01:12:50 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/pozole_with_cabbage": {
+    "criteria": {
+      "has_boiled_pork_and_corn": "2026-06-08 01:12:50 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/albacore_with_tomato_onion_and_green_bell_pepper_bucket": {
+    "criteria": {
+      "has_albacore_bucket": "2026-06-08 01:13:29 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-06-08 01:13:31 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-06-08 01:13:31 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-06-08 01:13:31 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-06-08 01:13:31 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-06-08 01:13:31 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-06-08 01:13:31 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-06-08 01:13:31 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/pale_oak_boat": {
+    "criteria": {
+      "in_water": "2026-06-08 01:13:31 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-06-08 01:13:31 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-06-08 01:13:31 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_slab": {
+    "criteria": {
+      "has_sandstone": "2026-06-08 01:13:33 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_sandstone": {
+    "criteria": {
+      "has_sandstone": "2026-06-08 01:13:33 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/sandstone_wall_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-06-08 01:13:33 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone": {
+    "criteria": {
+      "has_sandstone": "2026-06-08 01:13:33 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_stairs_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-06-08 01:13:33 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_stairs": {
+    "criteria": {
+      "has_sandstone": "2026-06-08 01:13:33 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-06-08 01:13:33 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_sandstone_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-06-08 01:13:33 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_slab_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-06-08 01:13:33 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone_slab_from_sandstone_stonecutting": {
+    "criteria": {
+      "has_sandstone": "2026-06-08 01:13:33 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/sandstone_wall": {
+    "criteria": {
+      "has_sandstone": "2026-06-08 01:13:33 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/elote": {
+    "criteria": {
+      "has_boiled_corn_on_the_cob": "2026-06-08 01:14:02 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/boiled_corn": {
+    "criteria": {
+      "has_boiled_corn_on_the_cob": "2026-06-08 01:14:02 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/rotombo": {
+    "criteria": {
+      "has_campfire": "2026-06-08 13:35:37 -0500"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-06-08 19:02:19 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_campfire_cooking": {
+    "criteria": {
+      "has_porkchop": "2026-06-08 21:08:15 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/diced_pork": {
+    "criteria": {
+      "has_porkchop": "2026-06-08 21:08:15 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop": {
+    "criteria": {
+      "has_porkchop": "2026-06-08 21:08:15 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_smoking": {
+    "criteria": {
+      "has_porkchop": "2026-06-08 21:08:15 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/boiled_porkchop_from_cooking_pot": {
+    "criteria": {
+      "has_porkchop": "2026-06-08 21:08:15 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/tia_veneno_cart": {
+    "criteria": {
+      "has_oil_bucket": "2026-06-08 21:08:25 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/chicharron_from_cooking_pot": {
+    "criteria": {
+      "has_boiled_porkchop": "2026-06-08 21:45:11 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/fried_chicken_pieces_from_cooking_pot": {
+    "criteria": {
+      "has_breaded_chicken_pieces": "2026-06-08 21:45:11 -0500"
+    },
+    "done": true
+  },
+  "DataVersion": 4790
+}

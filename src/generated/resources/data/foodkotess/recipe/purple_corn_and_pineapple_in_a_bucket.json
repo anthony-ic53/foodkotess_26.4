@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:purple_corn",
+    "foodkotess:pineapple",
+    "minecraft:bucket"
+  ],
+  "result": {
+    "id": "foodkotess:purple_corn_and_pineapple_in_a_bucket"
+  }
+}

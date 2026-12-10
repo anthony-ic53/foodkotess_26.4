@@ -1,0 +1,325 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-07-06 19:11:49 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:flower_forest": "2026-07-07 10:25:16 -0500",
+      "minecraft:savanna_plateau": "2026-07-07 11:49:15 -0500",
+      "minecraft:beach": "2026-07-06 19:13:13 -0500",
+      "minecraft:desert": "2026-07-06 19:11:50 -0500",
+      "minecraft:forest": "2026-07-06 19:16:23 -0500",
+      "minecraft:river": "2026-07-06 19:11:56 -0500",
+      "minecraft:lukewarm_ocean": "2026-07-06 19:13:51 -0500",
+      "minecraft:stony_shore": "2026-07-06 19:12:03 -0500",
+      "minecraft:savanna": "2026-07-06 19:13:35 -0500",
+      "minecraft:plains": "2026-07-06 19:16:24 -0500",
+      "minecraft:warm_ocean": "2026-07-06 19:12:08 -0500"
+    },
+    "done": false
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-07-06 19:12:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-07-06 19:12:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-07-06 19:12:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-07-06 19:12:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-07-06 19:12:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-07-06 19:12:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-07-06 19:12:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/pale_oak_boat": {
+    "criteria": {
+      "in_water": "2026-07-06 19:12:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-07-06 19:12:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-07-06 19:12:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2026-07-06 20:17:17 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/black_dye": {
+    "criteria": {
+      "has_ink_sac": "2026-07-06 20:19:57 -0500"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-07-06 20:20:42 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/white_dye": {
+    "criteria": {
+      "has_bone_meal": "2026-07-07 10:22:22 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bone_block": {
+    "criteria": {
+      "has_bone_meal": "2026-07-07 10:22:22 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/green_sauce_bottle": {
+    "criteria": {
+      "has_jalapeno": "2026-07-07 10:23:02 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/guajillo_chili_from_smoking_mirasol_pepper": {
+    "criteria": {
+      "has_mirasol_pepper": "2026-07-07 10:23:05 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/guajillo_chili_from_smelting_mirasol_pepper": {
+    "criteria": {
+      "has_mirasol_pepper": "2026-07-07 10:23:05 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/yellow_chili_paste": {
+    "criteria": {
+      "has_yellow_chili_pepper": "2026-07-07 10:23:10 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/yellow_chili_sauce_bottle": {
+    "criteria": {
+      "has_yellow_chili_pepper": "2026-07-07 10:23:10 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-07-07 10:23:12 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/ancho_chili_from_smoking_poblano_chili": {
+    "criteria": {
+      "has_poblano_chili": "2026-07-07 10:23:40 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/ancho_chili_from_smelting_poblano_chili": {
+    "criteria": {
+      "has_poblano_chili": "2026-07-07 10:23:40 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/ground_panca_chili": {
+    "criteria": {
+      "has_panca_chili": "2026-07-07 10:24:42 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/suspicious_stew_from_pink_tulip": {
+    "criteria": {
+      "has_pink_tulip": "2026-07-07 10:25:41 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pink_dye_from_pink_tulip": {
+    "criteria": {
+      "has_pink_tulip": "2026-07-07 10:25:41 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/suspicious_stew_from_red_tulip": {
+    "criteria": {
+      "has_red_tulip": "2026-07-07 10:25:49 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/red_dye_from_tulip": {
+    "criteria": {
+      "has_red_flower": "2026-07-07 10:25:49 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_all_mobs": {
+    "criteria": {
+      "minecraft:zombie": "2026-07-07 10:26:44 -0500"
+    },
+    "done": false
+  },
+  "minecraft:adventure/kill_a_mob": {
+    "criteria": {
+      "minecraft:zombie": "2026-07-07 10:26:44 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/salmorreta_bottle": {
+    "criteria": {
+      "has_nora_pepper": "2026-07-07 11:37:53 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cooked_squid_tube_from_smoking_squid_tube": {
+    "criteria": {
+      "has_squid_tube": "2026-07-07 11:38:40 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cooked_squid_tube_from_smelting_squid_tube": {
+    "criteria": {
+      "has_squid_tube": "2026-07-07 11:38:40 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cooked_shrimp_from_smelting_shrimp": {
+    "criteria": {
+      "has_shrimp": "2026-07-07 11:38:54 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/cooked_shrimp_from_smoking_shrimp": {
+    "criteria": {
+      "has_shrimp": "2026-07-07 11:38:54 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/tomato_sauce_bottle": {
+    "criteria": {
+      "has_tomato": "2026-07-07 11:39:47 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/ketchup_bottle": {
+    "criteria": {
+      "has_tomato": "2026-07-07 11:39:47 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/tomato_seeds": {
+    "criteria": {
+      "has_tomato": "2026-07-07 11:39:47 -0500"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-07-07 11:50:27 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/mushroom_stew": {
+    "criteria": {
+      "has_bowl": "2026-07-07 11:50:50 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/shrimp_paella": {
+    "criteria": {
+      "has_salmorreta_bottle": "2026-07-07 11:51:31 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/rice_and_sugar_in_milk_bowl": {
+    "criteria": {
+      "raw_rice": "2026-07-07 11:51:42 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/rice_from_cooking_pot": {
+    "criteria": {
+      "has_raw_rice": "2026-07-07 11:51:42 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/chaufa": {
+    "criteria": {
+      "has_rice": "2026-07-07 11:51:48 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/chicken_chaufa_with_sausage": {
+    "criteria": {
+      "has_rice": "2026-07-07 11:51:48 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/pork_chaufa": {
+    "criteria": {
+      "has_rice": "2026-07-07 11:51:48 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/bandeja_paisa": {
+    "criteria": {
+      "has_rice": "2026-07-07 11:51:48 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/pork_chaufa_with_sausage": {
+    "criteria": {
+      "has_rice": "2026-07-07 11:51:48 -0500"
+    },
+    "done": true
+  },
+  "foodkotess:recipes/food/chicken_chaufa": {
+    "criteria": {
+      "has_rice": "2026-07-07 11:51:48 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_coal": "2026-07-07 11:52:03 -0500"
+    },
+    "done": true
+  },
+  "DataVersion": 4790
+}

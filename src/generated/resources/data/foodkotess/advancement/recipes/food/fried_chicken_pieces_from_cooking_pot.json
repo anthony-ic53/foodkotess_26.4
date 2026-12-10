@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_breaded_chicken_pieces": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:boiled_porkchop"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:fried_chicken_pieces_from_cooking_pot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_breaded_chicken_pieces"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:fried_chicken_pieces_from_cooking_pot"
+    ]
+  }
+}

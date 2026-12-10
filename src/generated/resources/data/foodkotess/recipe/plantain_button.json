@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "plantain",
+  "ingredients": [
+    "foodkotess:plantain_planks"
+  ],
+  "result": {
+    "id": "foodkotess:plantain_button"
+  }
+}

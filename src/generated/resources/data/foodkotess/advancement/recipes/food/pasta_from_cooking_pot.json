@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_pasta'": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:raw_pasta"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:pasta_from_cooking_pot"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_pasta'"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:pasta_from_cooking_pot"
+    ]
+  }
+}

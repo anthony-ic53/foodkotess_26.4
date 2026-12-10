@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_lasagna": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:raw_lasagna"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:lasagna_from_smelting_raw_lasagna"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_lasagna"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:lasagna_from_smelting_raw_lasagna"
+    ]
+  }
+}

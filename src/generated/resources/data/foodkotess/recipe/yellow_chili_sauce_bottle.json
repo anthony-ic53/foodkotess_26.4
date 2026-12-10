@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:yellow_chili_pepper",
+    "foodkotess:mayo_bottle",
+    "foodkotess:coriander",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "foodkotess:yellow_chili_sauce_bottle"
+  }
+}

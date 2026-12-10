@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:pizza_dough",
+    "foodkotess:tomato_sauce_bottle",
+    "foodkotess:grated_cheese",
+    "foodkotess:pepperoni"
+  ],
+  "result": {
+    "id": "foodkotess:raw_pepperoni_pizza"
+  }
+}

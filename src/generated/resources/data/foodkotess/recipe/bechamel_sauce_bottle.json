@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:butter",
+    "foodkotess:wheat_flour",
+    "foodkotess:boiled_milk_bucket",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "foodkotess:bechamel_sauce_bottle"
+  }
+}

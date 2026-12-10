@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.35,
+  "group": "corn_leaf",
+  "ingredient": "foodkotess:corn_leaf",
+  "result": {
+    "id": "foodkotess:corn_husk"
+  }
+}

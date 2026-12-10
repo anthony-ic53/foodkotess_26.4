@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:peanuts",
+    "foodkotess:peanuts",
+    "foodkotess:peanuts",
+    "foodkotess:almond",
+    "foodkotess:almond",
+    "foodkotess:almond",
+    "foodkotess:raisins",
+    "minecraft:pumpkin_seeds"
+  ],
+  "result": {
+    "id": "foodkotess:trail_mix"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bread",
+    "foodkotess:cooked_patty",
+    "foodkotess:lettuce",
+    "foodkotess:tomato",
+    "foodkotess:pickle",
+    "foodkotess:onion"
+  ],
+  "result": {
+    "id": "foodkotess:vegetables_burger"
+  }
+}

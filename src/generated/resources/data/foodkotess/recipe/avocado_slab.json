@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "avocado",
+  "key": {
+    "#": "foodkotess:avocado_planks"
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "foodkotess:avocado_slab"
+  }
+}

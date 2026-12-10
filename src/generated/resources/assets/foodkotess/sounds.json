@@ -1,0 +1,161 @@
+{
+  "cuy_death": {
+    "sounds": [
+      {
+        "attenuation_distance": 8,
+        "name": "foodkotess:entity/cuy_death",
+        "pitch": 1.2,
+        "preload": true,
+        "stream": true,
+        "volume": 0.6,
+        "weight": 2
+      }
+    ],
+    "subtitle": "subtitles.foodkotess.cuy.death"
+  },
+  "cuy_hurt": {
+    "sounds": [
+      {
+        "attenuation_distance": 8,
+        "name": "foodkotess:entity/cuy_hurt1",
+        "preload": true,
+        "stream": true,
+        "volume": 0.5,
+        "weight": 2
+      },
+      {
+        "attenuation_distance": 8,
+        "name": "foodkotess:entity/cuy_hurt2",
+        "preload": true,
+        "stream": true,
+        "volume": 0.5,
+        "weight": 2
+      }
+    ],
+    "subtitle": "subtitles.foodkotess.cuy.hurt"
+  },
+  "cuy_idle": {
+    "sounds": [
+      {
+        "attenuation_distance": 8,
+        "name": "foodkotess:entity/cuy_idle1",
+        "preload": true,
+        "stream": true,
+        "volume": 0.5,
+        "weight": 2
+      },
+      {
+        "attenuation_distance": 8,
+        "name": "foodkotess:entity/cuy_idle2",
+        "preload": true,
+        "stream": true,
+        "volume": 0.5,
+        "weight": 2
+      },
+      {
+        "attenuation_distance": 8,
+        "name": "foodkotess:entity/cuy_idle3",
+        "preload": true,
+        "stream": true,
+        "volume": 0.5,
+        "weight": 2
+      }
+    ],
+    "subtitle": "subtitles.foodkotess.cuy.idle"
+  },
+  "frying": {
+    "sounds": [
+      {
+        "attenuation_distance": 8,
+        "name": "foodkotess:frying",
+        "pitch": 1.2,
+        "preload": true,
+        "stream": true,
+        "volume": 0.8,
+        "weight": 2
+      }
+    ],
+    "subtitle": "subtitles.foodkotess.frying"
+  },
+  "none": {
+    "sounds": [
+      {
+        "attenuation_distance": 1,
+        "name": "foodkotess:none",
+        "pitch": 0.1,
+        "preload": true,
+        "stream": true,
+        "volume": 0.1
+      }
+    ]
+  },
+  "open_package": {
+    "sounds": [
+      {
+        "attenuation_distance": 8,
+        "name": "foodkotess:open_packet",
+        "pitch": 1.2,
+        "preload": true,
+        "stream": true,
+        "volume": 0.8,
+        "weight": 2
+      }
+    ],
+    "subtitle": "subtitles.foodkotess.open_packet"
+  },
+  "turkey_death": {
+    "sounds": [
+      {
+        "attenuation_distance": 8,
+        "name": "foodkotess:entity/turkey_death",
+        "preload": true,
+        "stream": true,
+        "volume": 0.4,
+        "weight": 2
+      }
+    ],
+    "subtitle": "subtitles.foodkotess.turkey.death"
+  },
+  "turkey_hurt": {
+    "sounds": [
+      {
+        "attenuation_distance": 8,
+        "name": "foodkotess:entity/turkey_hurt1",
+        "preload": true,
+        "stream": true,
+        "volume": 0.4,
+        "weight": 2
+      },
+      {
+        "attenuation_distance": 8,
+        "name": "foodkotess:entity/turkey_hurt2",
+        "preload": true,
+        "stream": true,
+        "volume": 0.4,
+        "weight": 2
+      }
+    ],
+    "subtitle": "subtitles.foodkotess.turkey.hurt"
+  },
+  "turkey_idle": {
+    "sounds": [
+      {
+        "attenuation_distance": 8,
+        "name": "foodkotess:entity/turkey_idle1",
+        "preload": true,
+        "stream": true,
+        "volume": 0.4,
+        "weight": 2
+      },
+      {
+        "attenuation_distance": 8,
+        "name": "foodkotess:entity/turkey_idle2",
+        "preload": true,
+        "stream": true,
+        "volume": 0.4,
+        "weight": 2
+      }
+    ],
+    "subtitle": "subtitles.foodkotess.turkey.idle"
+  }
+}

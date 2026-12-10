@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "plantain",
+  "key": {
+    "#": "foodkotess:plantain_planks"
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "foodkotess:plantain_slab"
+  }
+}

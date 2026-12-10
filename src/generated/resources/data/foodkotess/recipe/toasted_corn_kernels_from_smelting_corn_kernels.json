@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.35,
+  "group": "corn_kernels",
+  "ingredient": "foodkotess:corn_kernels",
+  "result": {
+    "id": "foodkotess:toasted_corn_kernels"
+  }
+}

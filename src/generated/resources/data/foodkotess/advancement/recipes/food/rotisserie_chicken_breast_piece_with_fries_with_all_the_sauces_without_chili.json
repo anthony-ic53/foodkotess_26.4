@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_rotisserie_chicken_breast_piece_with_fries": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:rotisserie_chicken_breast_piece_with_fries"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:rotisserie_chicken_breast_piece_with_fries_with_all_the_sauces_without_chili"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_rotisserie_chicken_breast_piece_with_fries"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:rotisserie_chicken_breast_piece_with_fries_with_all_the_sauces_without_chili"
+    ]
+  }
+}

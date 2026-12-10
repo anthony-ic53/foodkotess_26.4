@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "group": "eggs",
+  "ingredient": "#minecraft:eggs",
+  "result": {
+    "count": 1,
+    "id": "foodkotess:boiled_egg"
+  }
+}

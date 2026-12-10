@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:corn_dough",
+    "foodkotess:red_bean_paste",
+    "foodkotess:grated_cheese"
+  ],
+  "result": {
+    "id": "foodkotess:raw_pupusa"
+  }
+}

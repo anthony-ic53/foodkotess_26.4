@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:ground_beef",
+    "#minecraft:eggs",
+    "foodkotess:breadcrumbs",
+    "foodkotess:grated_cheese",
+    "foodkotess:onion",
+    "foodkotess:parsley"
+  ],
+  "result": {
+    "count": 4,
+    "id": "foodkotess:raw_meatball"
+  }
+}

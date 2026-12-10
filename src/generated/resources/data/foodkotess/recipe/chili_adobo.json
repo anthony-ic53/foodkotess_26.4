@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:guajillo_chili",
+    "foodkotess:ancho_chili",
+    "minecraft:bucket"
+  ],
+  "result": {
+    "id": "foodkotess:chili_adobo"
+  }
+}

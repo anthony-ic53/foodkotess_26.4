@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "foodkotess:block/avocado_slab"
+    },
+    "type=double": {
+      "model": "foodkotess:block/avocado_planks"
+    },
+    "type=top": {
+      "model": "foodkotess:block/avocado_slab_top"
+    }
+  }
+}

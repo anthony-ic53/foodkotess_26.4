@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:flower_forest",
+    "minecraft:plains",
+    "minecraft:forest"
+  ],
+  "features": "foodkotess:rosemary_placed",
+  "step": "vegetal_decoration"
+}

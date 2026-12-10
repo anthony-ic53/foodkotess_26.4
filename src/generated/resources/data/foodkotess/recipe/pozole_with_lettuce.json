@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:boiled_porkchop",
+    "foodkotess:guajillo_chili_sauce",
+    "foodkotess:cut_lettuce",
+    "foodkotess:radish",
+    "foodkotess:boiled_corn",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "foodkotess:pozole_with_lettuce"
+  }
+}

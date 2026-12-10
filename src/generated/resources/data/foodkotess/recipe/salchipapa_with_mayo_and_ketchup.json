@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:salchipapa",
+    "foodkotess:mayo_bottle",
+    "foodkotess:ketchup_bottle"
+  ],
+  "result": {
+    "id": "foodkotess:salchipapa_with_mayo_and_ketchup"
+  }
+}

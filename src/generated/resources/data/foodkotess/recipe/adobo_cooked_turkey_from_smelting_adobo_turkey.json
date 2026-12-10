@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 0.35,
+  "group": "adobo_turkey",
+  "ingredient": "foodkotess:adobo_turkey",
+  "result": {
+    "id": "foodkotess:adobo_cooked_turkey"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:brewing_stand": 1,
+      "minecraft:oak_shelf": 3,
+      "minecraft:stonecutter": 1,
+      "foodkotess:albacore_bucket": 1,
+      "minecraft:crafting_table": 1,
+      "foodkotess:cooking_pot": 12,
+      "minecraft:furnace": 1,
+      "foodkotess:rotombo": 1,
+      "minecraft:sandstone": 12,
+      "minecraft:campfire": 3
+    },
+    "minecraft:picked_up": {
+      "minecraft:coal": 124,
+      "foodkotess:shredded_chicken": 1,
+      "minecraft:chicken": 121,
+      "minecraft:bucket": 2,
+      "foodkotess:grated_cheese": 1,
+      "foodkotess:raw_pasta": 1,
+      "foodkotess:boiled_chicken": 1
+    },
+    "minecraft:crafted": {
+      "foodkotess:grated_cheese": 6,
+      "minecraft:cooked_chicken": 35,
+      "foodkotess:raw_pasta": 3,
+      "minecraft:air": 0
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 28849,
+      "minecraft:walk_one_cm": 16474,
+      "minecraft:leave_game": 9,
+      "minecraft:play_time": 28849,
+      "minecraft:jump": 74,
+      "minecraft:time_since_death": 28849,
+      "minecraft:drop": 3,
+      "minecraft:interact_with_brewingstand": 2,
+      "minecraft:interact_with_furnace": 5,
+      "minecraft:sprint_one_cm": 6810,
+      "minecraft:total_world_time": 31560,
+      "minecraft:fly_one_cm": 8357,
+      "minecraft:walk_on_water_one_cm": 385,
+      "minecraft:crouch_one_cm": 741,
+      "minecraft:sneak_time": 358,
+      "minecraft:interact_with_stonecutter": 11
+    },
+    "minecraft:dropped": {
+      "foodkotess:shredded_chicken": 1,
+      "foodkotess:grated_cheese": 1,
+      "foodkotess:raw_pasta": 1
+    }
+  },
+  "DataVersion": 4790
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:purple_corn_water_bucket",
+    "foodkotess:sweet_potato_flour",
+    "minecraft:sugar",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "foodkotess:mazamorra_morada"
+  }
+}

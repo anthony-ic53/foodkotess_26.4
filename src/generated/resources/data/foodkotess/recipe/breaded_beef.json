@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:beef_dipped_in_egg",
+    "foodkotess:breadcrumbs"
+  ],
+  "result": {
+    "id": "foodkotess:breaded_beef"
+  }
+}

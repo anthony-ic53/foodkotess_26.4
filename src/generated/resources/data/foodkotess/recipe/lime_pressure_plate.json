@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "lime",
+  "key": {
+    "#": "foodkotess:lime_planks"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "foodkotess:lime_pressure_plate"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:rice",
+    "foodkotess:boiled_red_beans",
+    "foodkotess:cooked_ground_beef",
+    "foodkotess:fried_egg",
+    "foodkotess:fried_plantain",
+    "foodkotess:cooked_chorizo",
+    "foodkotess:chicharron",
+    "foodkotess:avocado",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "foodkotess:bandeja_paisa"
+  }
+}

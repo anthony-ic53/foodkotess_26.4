@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "foodkotess:egg_dough",
+  "result": {
+    "count": 6,
+    "id": "foodkotess:raw_lasagna_noodles"
+  }
+}

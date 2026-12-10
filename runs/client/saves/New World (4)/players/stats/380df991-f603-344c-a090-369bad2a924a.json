@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 6952,
+      "minecraft:time_since_rest": 6700,
+      "minecraft:walk_one_cm": 4448,
+      "minecraft:total_world_time": 14530,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 22435,
+      "minecraft:crouch_one_cm": 22,
+      "minecraft:sneak_time": 14,
+      "minecraft:play_time": 3350,
+      "minecraft:damage_dealt": 10,
+      "minecraft:jump": 32,
+      "minecraft:time_since_death": 3350
+    },
+    "minecraft:used": {
+      "minecraft:sand": 4,
+      "foodkotess:mustard_plant": 3,
+      "foodkotess:rosemary_flowers": 7
+    }
+  },
+  "DataVersion": 4790
+}

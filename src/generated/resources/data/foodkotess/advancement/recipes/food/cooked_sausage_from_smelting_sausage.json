@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sausage": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:sausage"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:cooked_sausage_from_smelting_sausage"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_sausage"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:cooked_sausage_from_smelting_sausage"
+    ]
+  }
+}

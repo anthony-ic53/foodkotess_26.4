@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:tamal_dough",
+    "foodkotess:chili_sauce_bottle",
+    "minecraft:porkchop",
+    "foodkotess:corn_husk",
+    "foodkotess:corn_husk",
+    "foodkotess:corn_husk"
+  ],
+  "result": {
+    "count": 3,
+    "id": "foodkotess:raw_red_tamal"
+  }
+}

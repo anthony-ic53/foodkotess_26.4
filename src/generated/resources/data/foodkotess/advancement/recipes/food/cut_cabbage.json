@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cabbage": {
+      "conditions": {
+        "items": [
+          {
+            "items": "foodkotess:cabbage"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "foodkotess:cut_cabbage"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_cabbage"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "foodkotess:cut_cabbage"
+    ]
+  }
+}

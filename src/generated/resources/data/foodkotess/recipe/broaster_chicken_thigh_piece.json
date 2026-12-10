@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "foodkotess:fried_chicken_thigh_piece",
+    "foodkotess:fries",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "foodkotess:broaster_chicken_thigh_piece"
+  }
+}
